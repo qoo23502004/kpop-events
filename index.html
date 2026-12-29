@@ -150,11 +150,11 @@ footer div{padding:16px 2px 26px}
 <header>
   <div class="header-inner">
     <h1>K-pop 活動追蹤</h1>
-    <p class="lede">18 組藝人公開演出與出席活動清單，期間 2026 年 12 月 29 日至 2027 年 6 月 29 日。演唱會、粉絲見面會、音樂祭、頒獎典禮與年末舞台、簽售等公開活動一併收錄，台灣場附接送機資訊。</p>
+    <p class="lede">18 組藝人公開演出與出席活動清單，期間 2026 年 12 月 29 日至 2027 年 6 月 29 日。演唱會、粉絲見面會、音樂祭、頒獎典禮與年末舞台、簽售等公開活動一併收錄，快閃店僅收韓國與台灣，台灣場附接送機資訊。</p>
     <div class="stats" aria-label="清單概要">
-      <div class="stat"><b>109 筆</b><span>活動總數</span></div>
+      <div class="stat"><b>111 筆</b><span>活動總數</span></div>
       <div class="stat"><b>18 組</b><span>追蹤藝人</span></div>
-      <div class="stat"><b>9 筆</b><span>台灣場活動</span></div>
+      <div class="stat"><b>10 筆</b><span>台灣場活動</span></div>
       <div class="stat"><b>2026-12-29</b><span>資料彙整日期</span></div>
     </div>
   </div>
@@ -172,7 +172,7 @@ footer div{padding:16px 2px 26px}
     <div class="chips" id="typeChips"></div>
 
     <h2>地區</h2>
-    <button type="button" class="tw-toggle" id="twToggle" aria-pressed="false">只看台灣場（9 筆）</button>
+    <button type="button" class="tw-toggle" id="twToggle" aria-pressed="false">只看台灣場（10 筆）</button>
     <button type="button" class="clear" id="clearBtn">清除全部篩選</button>
   </aside>
 
@@ -184,7 +184,7 @@ footer div{padding:16px 2px 26px}
     <div id="results"></div>
     <div class="empty" id="empty" hidden>
       <b>找不到符合的活動</b>
-      試試換個關鍵字，或清除篩選看全部 109 筆。
+      試試換個關鍵字，或清除篩選看全部 111 筆。
     </div>
 <section class="notes" aria-label="閱讀說明">
   <div class="notes-box">
@@ -192,7 +192,7 @@ footer div{padding:16px 2px 26px}
     <ul>
       <li>本清單僅列截至 2026-12-29 已公布的活動；尚未公布日期或陣容的活動未列入，不代表確定不出席。活動資訊可能異動，請以每筆的來源連結為準。</li>
       <li>台灣場的接送機資訊若未公開，會直接標示「尚未公開」；品牌活動、時裝週等出席行程通常臨近活動才公布，屬資料缺口。</li>
-      <li>TWICE 含 MISAMO 與成員個人公開演出／出席（如志效智利音樂節、娜璉主持、多賢特別嘉賓）；RESCENE 含 2027 年 2 月首爾首次單獨演唱會。TWICE 團體目前未公布 2027 年巡演，故無團體巡演場次。</li>
+      <li>TWICE 含 MISAMO 與成員個人公開演出／出席（如志效智利音樂節、娜璉主持、多賢特別嘉賓）；RESCENE 含 2027 年 2 月首爾首次單獨演唱會，及首爾場後追加的大田、光州、釜山場（日期與場地未公布）；TWICE 台北快閃店（2026-12-30～2027-01-10）藝人本人出席未公布。TWICE 團體目前未公布 2027 年巡演，故無團體巡演場次。</li>
       <li>每週音樂節目打歌舞台以回歸打歌期摘要；彙整時各組均未查到已公布回歸日期，故無打歌期摘要。IVE 2027 年 7 月 3–4 日東京 MUFG Stadium 演唱會在期間外，未列入。</li>
     </ul>
   </div>
@@ -225,6 +225,17 @@ var EVENTS = [
   "type": "頒獎・年末舞台",
   "taiwan": false,
   "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2026-12-30～2027-01-10",
+  "sort": "2026-12-30",
+  "title": "TWICE 11TH ANNIVERSARY POP-UP STORE <TWICE THE THRILL> in TAIPEI（藝人本人出席未公布）",
+  "venue": "台北 新光三越台北信義新天地 A9 9F",
+  "url": "https://vook.space/zh/32/twice-2027",
+  "type": "快閃店",
+  "taiwan": true,
+  "airport": "快閃店活動，藝人本人出席未公布；目前未公開抵台／離台或接送機資訊。"
  },
  {
   "artist": "Hearts2Hearts",
@@ -942,6 +953,17 @@ var EVENTS = [
   "airport": ""
  },
  {
+  "artist": "RESCENE",
+  "dateLabel": "日期未公布（首爾場後追加大田、光州、釜山）",
+  "sort": "2027-02-21",
+  "title": "2027 RESCENE CONCERT 追加場（大田、光州、釜山；日期與場地未公布）",
+  "venue": "大田、光州、釜山（場地未公布）",
+  "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/2H7LOLYNJNCCVE27YFKUP65BAA/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
   "artist": "TWICE",
   "dateLabel": "2027-02-26",
   "sort": "2027-02-26",
@@ -1412,7 +1434,7 @@ var ARTIST_COLORS = {
   "TWICE":"#f43f8e","RESCENE":"#16a34a"
 };
 var ARTIST_ORDER = ["izna","IVE","KWON EUNBI（權恩妃）","LE SSERAFIM","BABYMONSTER","aespa","YENA（崔叡娜）","ITZY","NMIXX","i-dle MIYEON","i-dle MINNIE","KiiiKiii","ILLIT","Hearts2Hearts","MEOVV","FIFTY FIFTY","TWICE","RESCENE"];
-var TYPES = ["演唱會・Fancon","頒獎・年末舞台","跨年舞台","音樂祭・拼盤","簽售・粉絲活動","出席活動"];
+var TYPES = ["演唱會・Fancon","頒獎・年末舞台","跨年舞台","音樂祭・拼盤","簽售・粉絲活動","出席活動","快閃店"];
 var WD = ["週日","週一","週二","週三","週四","週五","週六"];
 
 var state = { q:"", artist:"", type:"", tw:false };
