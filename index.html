@@ -1,0 +1,1517 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>K-pop 活動追蹤｜18 組藝人公開演出與出席活動</title>
+<meta name="description" content="izna、IVE、LE SSERAFIM、BABYMONSTER、aespa 等 18 組 K-pop 藝人 2026-12-29 至 2027-06-29 公開演出與出席活動清單，可搜尋與篩選，台灣場附接送機資訊。" />
+<style>
+:root{
+  --bg:#f3f3f8; --surface:#ffffff; --surface2:#eceaf4; --ink:#1a1626; --muted:#5d5872;
+  --line:#ddd9ea; --accent:#6d28d9; --accent-ink:#ffffff; --pink:#db2777;
+  --tw-bg:#fdf2f8; --tw-line:#f5c6dd; --tw-ink:#9d174d;
+  --shadow:0 1px 3px rgba(26,22,38,.08),0 8px 24px -16px rgba(26,22,38,.25);
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12101c; --surface:#1d1a2e; --surface2:#28223f; --ink:#f1eefb; --muted:#b3acd0;
+    --line:#37304f; --accent:#a78bfa; --accent-ink:#1a1626; --pink:#f472b6;
+    --tw-bg:#2e1a2b; --tw-line:#5b2b4a; --tw-ink:#f9a8d4;
+    --shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px -16px rgba(0,0,0,.6);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.6;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+a{color:var(--accent)}
+button{font:inherit;cursor:pointer;min-height:40px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+header{background:linear-gradient(120deg,#241243 0%,#4c1d95 55%,#9d174d 130%);color:#fff}
+.header-inner{max-width:1240px;margin:0 auto;padding:34px 20px 26px}
+h1{margin:0;font-size:clamp(28px,4.5vw,42px);line-height:1.2;letter-spacing:.01em}
+.lede{margin:10px 0 0;font-size:clamp(15px,2vw,18px);color:#e6defc;max-width:46em}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px 16px;min-width:104px}
+.stat b{display:block;font-size:24px;line-height:1.25}
+.stat span{font-size:13px;color:#ddd2fb}
+
+/* ---------- layout ---------- */
+.layout{max-width:1240px;margin:0 auto;padding:22px 20px 8px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:26px;align-items:start}
+aside{position:sticky;top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+aside h2{font-size:15px;margin:20px 0 10px}
+aside h2:first-of-type{margin-top:18px}
+.search-label{font-size:15px;font-weight:700;display:block;margin-bottom:8px}
+#search{width:100%;min-height:46px;padding:10px 14px;font:inherit;font-size:16px;color:var(--ink);
+  background:var(--bg);border:1.5px solid var(--line);border-radius:10px}
+#search::placeholder{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;
+  border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:14.5px;line-height:1.3}
+.chip .dot{width:9px;height:9px;border-radius:50%;flex:none}
+.chip .n{color:var(--muted);font-size:12.5px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.chip[aria-pressed="true"] .n{color:inherit;opacity:.8}
+.tw-toggle{width:100%;padding:10px 14px;border-radius:10px;border:1.5px solid var(--tw-line);
+  background:var(--tw-bg);color:var(--tw-ink);font-weight:700;font-size:15.5px}
+.tw-toggle[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.clear{width:100%;margin-top:10px;padding:9px 14px;border-radius:10px;border:1.5px solid var(--line);
+  background:transparent;color:var(--muted);font-size:14.5px}
+.clear:hover{color:var(--ink)}
+
+/* ---------- results ---------- */
+.result-bar{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:2px 0 6px}
+.result-bar .count{font-size:19px;font-weight:800}
+.result-bar .hint{color:var(--muted);font-size:14px}
+.month{margin:26px 0 12px;font-size:20px;display:flex;align-items:center;gap:12px}
+.month::after{content:"";flex:1;height:1px;background:var(--line)}
+.month .mn{color:var(--muted);font-size:14px;font-weight:400}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:1180px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:16px 18px;display:grid;grid-template-columns:74px minmax(0,1fr);gap:16px}
+.datebox{text-align:center;border-right:1px solid var(--line);padding-right:14px;align-self:start}
+.datebox .md{font-size:21px;font-weight:800;line-height:1.25;white-space:nowrap}
+.datebox .md.tbd{font-size:16.5px}
+.datebox .wd{font-size:13.5px;color:var(--muted)}
+.datebox .yr{font-size:12.5px;color:var(--muted)}
+.datebox .range{font-size:12.5px;color:var(--pink);font-weight:700;line-height:1.4}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:7px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;
+  background:var(--surface2);border-radius:999px;padding:2px 11px;line-height:1.7}
+.tag .dot{width:8px;height:8px;border-radius:50%}
+.tag.type{font-weight:500;color:var(--muted)}
+.tag.tw{background:var(--tw-bg);color:var(--tw-ink);border:1px solid var(--tw-line)}
+.card h3{margin:0 0 5px;font-size:16.5px;line-height:1.45}
+.venue{margin:0;color:var(--muted);font-size:14.5px}
+.datelabel{margin:3px 0 0;color:var(--muted);font-size:13.5px}
+.airport{margin-top:11px;background:var(--tw-bg);border:1px solid var(--tw-line);border-radius:10px;
+  padding:10px 13px;font-size:14px;color:var(--ink)}
+.airport b{color:var(--tw-ink)}
+.airport a{display:inline-block;padding:2px 0}
+.card-foot{margin-top:10px}
+.source{display:inline-flex;align-items:center;min-height:36px;padding:4px 2px;font-size:14px;font-weight:600;text-decoration:none}
+.source:hover{text-decoration:underline}
+.empty{background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius);
+  padding:38px 22px;text-align:center;color:var(--muted);margin-top:16px}
+.empty b{color:var(--ink);display:block;font-size:17px;margin-bottom:6px}
+
+/* ---------- notes / footer ---------- */
+.notes{max-width:1240px;margin:14px auto 0;padding:0 20px 40px}
+.notes-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+.notes-box h2{margin:0 0 10px;font-size:17px}
+.notes-box ul{margin:0;padding-left:1.3em;color:var(--muted);font-size:14.5px}
+.notes-box li{margin:5px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer div{max-width:1240px;margin:0 auto;padding:16px 20px 26px}
+
+/* ---------- mobile ---------- */
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px}
+  aside{position:static;padding:16px}
+  .header-inner{padding:26px 18px 22px}
+  .stat{min-width:calc(50% - 5px);flex:1}
+  .card{grid-template-columns:64px minmax(0,1fr);gap:13px;padding:15px 15px}
+  .datebox{padding-right:11px}
+  .datebox .md{font-size:19px}
+  .chip{padding:8px 13px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <h1>K-pop 活動追蹤</h1>
+    <p class="lede">18 組藝人公開演出與出席活動清單，期間 2026 年 12 月 29 日至 2027 年 6 月 29 日。演唱會、粉絲見面會、音樂祭、頒獎典禮與年末舞台、簽售等公開活動一併收錄，台灣場附接送機資訊。</p>
+    <div class="stats" aria-label="清單概要">
+      <div class="stat"><b>109 筆</b><span>活動總數</span></div>
+      <div class="stat"><b>18 組</b><span>追蹤藝人</span></div>
+      <div class="stat"><b>9 筆</b><span>台灣場活動</span></div>
+      <div class="stat"><b>2026-12-29</b><span>資料彙整日期</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside aria-label="搜尋與篩選">
+    <label class="search-label" for="search">快速搜尋</label>
+    <input id="search" type="search" placeholder="藝人、活動名稱、城市或場地…" autocomplete="off" />
+
+    <h2>藝人</h2>
+    <div class="chips" id="artistChips"></div>
+
+    <h2>活動類型</h2>
+    <div class="chips" id="typeChips"></div>
+
+    <h2>地區</h2>
+    <button type="button" class="tw-toggle" id="twToggle" aria-pressed="false">只看台灣場（9 筆）</button>
+    <button type="button" class="clear" id="clearBtn">清除全部篩選</button>
+  </aside>
+
+  <main>
+    <div class="result-bar">
+      <span class="count" id="resultCount" role="status" aria-live="polite"></span>
+      <span class="hint" id="resultHint">依日期排序，日期為活動當地日期</span>
+    </div>
+    <div id="results"></div>
+    <div class="empty" id="empty" hidden>
+      <b>找不到符合的活動</b>
+      試試換個關鍵字，或清除篩選看全部 109 筆。
+    </div>
+  </main>
+</div>
+
+<section class="notes" aria-label="閱讀說明">
+  <div class="notes-box">
+    <h2>閱讀說明</h2>
+    <ul>
+      <li>本清單僅列截至 2026-12-29 已公布的活動；尚未公布日期或陣容的活動未列入，不代表確定不出席。活動資訊可能異動，請以每筆的來源連結為準。</li>
+      <li>台灣場的接送機資訊若未公開，會直接標示「尚未公開」；品牌活動、時裝週等出席行程通常臨近活動才公布，屬資料缺口。</li>
+      <li>TWICE 含 MISAMO 與成員個人公開演出／出席（如志效智利音樂節、娜璉主持、多賢特別嘉賓）；RESCENE 含 2027 年 2 月首爾首次單獨演唱會。TWICE 團體目前未公布 2027 年巡演，故無團體巡演場次。</li>
+      <li>每週音樂節目打歌舞台以回歸打歌期摘要；彙整時各組均未查到已公布回歸日期，故無打歌期摘要。IVE 2027 年 7 月 3–4 日東京 MUFG Stadium 演唱會在期間外，未列入。</li>
+    </ul>
+  </div>
+</section>
+
+<footer><div>K-pop 活動追蹤 · 資料彙整於 2026-12-29 · 每筆活動附來源連結</div></footer>
+
+<script>
+var EVENTS = [
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2026-12-29",
+  "sort": "2026-12-29",
+  "title": "2026 MBC 演藝大賞（MINAMI 主持、WONI 頒獎）",
+  "venue": "首爾上岩 MBC Media Center 公開廳",
+  "url": "https://www.diarypoint.com/en/news/8620/2026-kbs-mbc-sbs-entertainment-awards-dates-times-mcs-streaming",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ILLIT",
+  "dateLabel": "2026-12-30",
+  "sort": "2026-12-30",
+  "title": "第68屆日本唱片大賞（Japan Record Awards）",
+  "venue": "日本（地點未查證）",
+  "url": "https://www.seoulpulsenews.com/p/illit.html",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "Hearts2Hearts",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC 歌謠大祭典：SHOUT OUT",
+  "venue": "高陽 MBC Dream Center（Ilsan）",
+  "url": "https://www.allkpop.com/article/2026/12/2026-mbc-gayo-daejejeon-reveals-37-act-lineup-with-stray-kids-aespa-ive-and-more",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ILLIT",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "第77屆 NHK 紅白歌合戰（Kohaku Uta Gassen）",
+  "venue": "東京 NHK Hall（依彙整頁）",
+  "url": "https://en.ssul.app/yearend/",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC 歌謠大祭典：SHOUT OUT",
+  "venue": "地點未查證（MBC播出）",
+  "url": "https://www.allkpop.com/article/2026/12/2026-mbc-gayo-daejejeon-reveals-37-act-lineup-with-stray-kids-aespa-ive-and-more",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC Gayo Daejejeon: SHOUT OUT（MBC 歌謠大祭典）",
+  "venue": "一山 MBC Dream Center（公開廳）",
+  "url": "https://tripkculture.com/posts/sbs-gayo-daejejeon-mbc-gayo-daejejeon-2026",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "KWON EUNBI（權恩妃）",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2027 Countdown Show LIGHT NOW／2027 Countdown Myeongdong Square Festival（KBS 跨年舞台）",
+  "venue": "首爾明洞廣場戶外舞台（樂天百貨本店前）",
+  "url": "https://www.biaslist.co/articles/kiss-of-life-stayc-sf9-and-more-to-perform-at-kbs-light-now-new-year-countdown",
+  "type": "跨年舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "KiiiKiii",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC 歌謠大祭典：SHOUT OUT",
+  "venue": "高陽一山／MBC Dream Center 等",
+  "url": "https://tripkculture.com/posts/sbs-gayo-daejeon-mbc-gayo-daejejeon-2026",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "MEOVV",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC 歌謠大祭典：SHOUT OUT",
+  "venue": "高陽 MBC Dream Center（Ilsan）",
+  "url": "https://www.allkpop.com/article/2026/12/2026-mbc-gayo-daejejeon-reveals-37-act-lineup-with-stray-kids-aespa-ive-and-more",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "NMIXX",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC 歌謠大祭典：SHOUT OUT",
+  "venue": "高陽一山／MBC Dream Center 等",
+  "url": "https://tripkculture.com/posts/sbs-gayo-daejeon-mbc-gayo-daejejeon-2026",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC Gayo Daejejeon: SHOUT OUT（MBC 歌謠大祭典）",
+  "venue": "一山 MBC Dream Center（公開廳）",
+  "url": "https://tripkculture.com/posts/sbs-gayo-daejeon-mbc-gayo-daejejeon-2026",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "YENA（崔叡娜）",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2027 臺北最HIGH新年城跨年晚會",
+  "venue": "台北 臺北市政府前市民廣場",
+  "url": "https://news.tvbs.com.tw/life/4065996",
+  "type": "跨年舞台",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載跨年晚會日期時間、地點與卡司，尚未公開 YENA 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://www.knews.com.tw/news/1BB859A4304D8DA29F16F772F9D79E39\" target=\"_blank\" rel=\"noopener\">知新聞</a>）。"
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC 歌謠大祭典：SHOUT OUT（Karina 主持）",
+  "venue": "地點未查證（MBC播出）",
+  "url": "https://www.allkpop.com/article/2026/12/2026-mbc-gayo-daejejeon-reveals-37-act-lineup-with-stray-kids-aespa-ive-and-more",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "i-dle MINNIE",
+  "dateLabel": "2026-12-31（CNN 節目韓國時間 21:00 起，i-dle 演出確切時段未公布）",
+  "sort": "2026-12-31",
+  "title": "CNN《New Year's Eve Live: Around the World》首爾段 i-dle 獨家演出",
+  "venue": "首爾（確切演出地點未公布）",
+  "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world",
+  "type": "跨年舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "i-dle MIYEON",
+  "dateLabel": "2026-12-31（CNN 節目韓國時間 21:00 起，i-dle 演出確切時段未公布）",
+  "sort": "2026-12-31",
+  "title": "CNN《New Year's Eve Live: Around the World》首爾段 i-dle 獨家演出",
+  "venue": "首爾（確切演出地點未公布）",
+  "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world",
+  "type": "跨年舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2026-12-31",
+  "sort": "2026-12-31",
+  "title": "2026 MBC Gayo Daejejeon: SHOUT OUT（MBC 歌謠大祭典）",
+  "venue": "一山 MBC Dream Center（公開廳）",
+  "url": "https://tripkculture.com/posts/sbs-gayo-daejeon-mbc-gayo-daejejeon-2026",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-01",
+  "sort": "2027-01-01",
+  "title": "電影《Teen Cop》（고딩형사）元旦特別舞台問候（Ryujin）",
+  "venue": "地點未公布",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/22/ZWS4TEDDMBEKJNMMIVHDRNS4KM/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-02",
+  "sort": "2027-01-02",
+  "title": "CHAERYEONG《Lovesick》面對面簽售（抽選制）",
+  "venue": "北京（場地未公布）",
+  "url": "https://www.kpopcomebacks.com/fansigns/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-01-08",
+  "sort": "2027-01-08",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "香港 AsiaWorld-Arena",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-01-09",
+  "sort": "2027-01-09",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "香港 AsiaWorld-Arena",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "Hearts2Hearts",
+  "dateLabel": "2027-01-09",
+  "sort": "2027-01-09",
+  "title": "第41屆 Golden Disc Awards Day 1",
+  "venue": "越南河內 Vietnam Exposition Center（VEC）戶外特設舞台",
+  "url": "https://k24n.com/blog/golden-disc-awards-2027-date-venue-how-to-watch",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-09",
+  "sort": "2027-01-09",
+  "title": "電影《Teen Cop》New Year Laughs Tour 舞台問候（Ryujin；巡迴含首爾，確切場地未公布）",
+  "venue": "地點未公布",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/22/ZWS4TEDDMBEKJNMMIVHDRNS4KM/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "KiiiKiii",
+  "dateLabel": "2027-01-09",
+  "sort": "2027-01-09",
+  "title": "第41屆金唱片獎 Day 1",
+  "venue": "河內／Vietnam Exposition Center（VEC）戶外舞台",
+  "url": "https://www.theidol.ai/en/events/golden-disc-awards-2027/",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "MEOVV",
+  "dateLabel": "2027-01-09",
+  "sort": "2027-01-09",
+  "title": "《GO HARD》香港簽售（Lane Crawford）",
+  "venue": "香港尖沙咀 Harbour City／Lane Crawford",
+  "url": "https://www.instagram.com/p/DhFHmRoOJd4/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "YENA（崔叡娜）",
+  "dateLabel": "2027-01-09",
+  "sort": "2027-01-09",
+  "title": "第41屆 Golden Disc Awards Day 1",
+  "venue": "河內 Vietnam Exposition Center (VEC) 戶外特設舞台",
+  "url": "https://thekpopstage.com/golden-disc-awards-2027-time-lineup-nominees-how-to-watch/",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-01-10",
+  "sort": "2027-01-10",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "香港 AsiaWorld-Arena",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-10",
+  "sort": "2027-01-10",
+  "title": "第 41 屆 Golden Disc Awards Day 2",
+  "venue": "河內 Vietnam Exposition Center（VEC）戶外特別舞台",
+  "url": "https://utilzip.com/en/kpop/golden-disc-awards",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2027-01-10",
+  "sort": "2027-01-10",
+  "title": "第 41 屆 Golden Disc Awards Day 2",
+  "venue": "河內 Vietnam Exposition Center（VEC）戶外特別舞台",
+  "url": "https://k24n.com/blog/kpop-year-end-music-shows-2026",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "i-dle MINNIE",
+  "dateLabel": "日期未公布（展期 2027-01-10～2027-02-10；抽選報名 2027-01-10～2027-01-25、2027-01-27 公布中選者，本人出席日未公布）",
+  "sort": "2027-01-10",
+  "title": "i-dle MEDIA EXHIBITION : CITY of SENSE「EXHIBITION DATE WITH MINNIE」（與 MINNIE 觀展及合照，15 名中選者）",
+  "venue": "曼谷／EMSPHERE",
+  "url": "https://www.instagram.com/p/DhMNgQbkrr4/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-13",
+  "sort": "2027-01-13",
+  "title": "電影《Teen Cop》上映日舞台問候（Ryujin）",
+  "venue": "地點未公布",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/22/ZWS4TEDDMBEKJNMMIVHDRNS4KM/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-14",
+  "sort": "2027-01-14",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "曼徹斯特 AO Arena",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-16（大邱舞台問候；當晚另赴釜山電影殿堂 mini GV）",
+  "sort": "2027-01-16",
+  "title": "電影《Teen Cop》（고딩형사）開映週末大邱舞台問候（Ryujin）＋當晚釜山電影殿堂 mini GV",
+  "venue": "大邱 Megabox Daegu Shinsegae、CGV Daegu Hyundai、Megabox Daegu Premium、CGV Daegu、Cine Q Daegu Gyeongsan；當晚釜山 Busan Cinema Center mini GV",
+  "url": "https://osen.co.kr/article/G1112929301",
+  "type": "出席活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "EP《Looks Can Kill》發行紀念序號抽選特別活動（簽售／粉絲活動，抽選制）",
+  "venue": "東京 東京ポートシティ竹芝 ポートホール",
+  "url": "https://ive-official.jp/mob/news/newsShw.php?cd=OF10443&site=DIVE",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "KiiiKiii",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "D Awards 2027",
+  "venue": "仁川／南洞體育館",
+  "url": "https://www.soompi.com/article/1894887wpp/d-awards-2027-cancels-paris-edition-announces-new-venue-and-lineup",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "D Awards 2027",
+  "venue": "仁川 Namdong Gymnasium（南洞體育館）",
+  "url": "https://filmvivo.com/d-awards-2027-january-16-jihyo-txt-wayv-unext-stream/",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "D Awards 2027（JIHYO 主持並演出）",
+  "venue": "仁川 Namdong Gymnasium（南洞體育館）",
+  "url": "https://filmvivo.com/d-awards-2027-january-16-jihyo-txt-wayv-unext-stream/",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "YENA（崔叡娜）",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "D Awards 2027",
+  "venue": "仁川 Namdong Gymnasium",
+  "url": "https://www.soompi.com/article/1894887wpp/d-awards-2027-cancels-paris-edition-announces-new-venue-and-lineup",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "倫敦 The O2 Arena",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "JAPAN 1st MINI ALBUM《HANDLE WITH CARE》發行＆JAPAN DEBUT 紀念序號抽選特別活動（簽售／粉絲活動，抽選制）",
+  "venue": "京都 みやこめっせ 第3展示場",
+  "url": "https://jigeum.media/oshikatsu/artist/izna/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-17（釜山舞台問候）",
+  "sort": "2027-01-17",
+  "title": "電影《Teen Cop》（고딩형사）開映週末釜山舞台問候（Ryujin）",
+  "venue": "釜山 CGV Centum City、Lotte Cinema Centum City、CGV Seomyeon、Lotte Cinema Busan Jangnim、Lotte Cinema Gwangbok",
+  "url": "https://osen.co.kr/article/G1112929301",
+  "type": "出席活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-17",
+  "sort": "2027-01-17",
+  "title": "EP《Looks Can Kill》發行紀念序號抽選特別活動（簽售／粉絲活動，抽選制）",
+  "venue": "大阪 梅田クリスタルホール",
+  "url": "https://ive-official.jp/mob/news/newsShw.php?cd=OF10443&site=DIVE",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2027-01-17",
+  "sort": "2027-01-17",
+  "title": "JAPAN 1st MINI ALBUM《HANDLE WITH CARE》發行＆JAPAN DEBUT 紀念序號抽選特別活動（簽售／粉絲活動，抽選制）",
+  "venue": "東京 TODA HALL & CONFERENCE TOKYO（HALL A）",
+  "url": "https://jigeum.media/oshikatsu/artist/izna/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-19",
+  "sort": "2027-01-19",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "阿姆斯特丹 Ziggo Dome",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-22",
+  "sort": "2027-01-22",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "斯德哥爾摩 Avicii Arena",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-01-23",
+  "sort": "2027-01-23",
+  "title": "CHAERYEONG《Lovesick》FANSIGN & PHOTO EVENT in TAIPEI（面對面簽售＋1:1 合照，抽選制）",
+  "venue": "台北（場地未公布）",
+  "url": "https://www.threads.com/@xuan19971114/post/Dgt5l3aFeaV",
+  "type": "簽售・粉絲活動",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，主辦 fairytree 中獎者公告僅載活動日期時間（2027-01-23 14:00 TST）與場地另行通知得獎者，尚未公開 CHAERYEONG 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://www.fairytree.com.tw/blog/posts/announcement-of-winners%EF%BD%9Cchaeryeong-lovesick-fansigneventintaipei\" target=\"_blank\" rel=\"noopener\">fairytree 中獎者公告</a>）。"
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-23",
+  "sort": "2027-01-23",
+  "title": "EP《Looks Can Kill》一直娱北京線下簽售會（抽選制；REI 不參與現場簽售）",
+  "venue": "北京非公開場地（確切場地未公布）",
+  "url": "https://www.sina.cn/news/detail/5380042705864202.html",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "LE SSERAFIM",
+  "dateLabel": "2027-01-23",
+  "sort": "2027-01-23",
+  "title": "日本出道 4 週年 Celebration Greeting 粉絲活動（《Made My Night》購買者抽選制；具體場地僅通知中選者）",
+  "venue": "大阪市內（場地未公開）",
+  "url": "https://www.le-sserafim.jp/news/555c78286abe",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "LE SSERAFIM",
+  "dateLabel": "2027-01-24",
+  "sort": "2027-01-24",
+  "title": "日本出道 4 週年 Celebration Greeting 粉絲活動（《Made My Night》購買者抽選制；具體場地僅通知中選者）",
+  "venue": "東京都內（場地未公開）",
+  "url": "https://www.le-sserafim.jp/news/555c78286abe",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-24",
+  "sort": "2027-01-24",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "哥本哈根 Royal Arena",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-26",
+  "sort": "2027-01-26",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "柏林 Uber Arena",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-29",
+  "sort": "2027-01-29",
+  "title": "IVE WORLD TOUR <SHOW WHAT I AM> ENCORE",
+  "venue": "首爾 KSPO Dome",
+  "url": "https://kpopgo.art/news/ive-show-what-i-am-world-tour-2026-travel-guide",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2027-01-29",
+  "sort": "2027-01-29",
+  "title": "第 34 屆 Hanteo Music Awards 2026",
+  "venue": "高陽 KINTEX Exhibition Center 1 Hall 1",
+  "url": "https://www.hanteonews.com/en/article/94415",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-29",
+  "sort": "2027-01-29",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "米蘭 Unipol Dome",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-30",
+  "sort": "2027-01-30",
+  "title": "IVE WORLD TOUR <SHOW WHAT I AM> ENCORE",
+  "venue": "首爾 KSPO Dome",
+  "url": "https://kpopgo.art/news/ive-show-what-i-am-world-tour-2026-travel-guide",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-01-30",
+  "sort": "2027-01-30",
+  "title": "J.Y. PARK CONCERT <WET> IN JAPAN（DAHYUN 特別嘉賓）",
+  "venue": "東京 Kanadevia Hall（TOKYO DOME CITY HALL）",
+  "url": "https://twicetours.com/dahyun-jy-park-tokyo/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "FIFTY FIFTY",
+  "dateLabel": "2027-01-31",
+  "sort": "2027-01-31",
+  "title": "2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble] 台北站",
+  "venue": "台北 LEGACY TERA",
+  "url": "https://m.koreaherald.com/article/10941183",
+  "type": "演唱會・Fancon",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開資訊僅載演出日期時間（2027-01-31 18:00）、地點與售票資訊，尚未公開 FIFTY FIFTY 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://encoretaiwan.com/concerts/fifty-fifty-legacy-tera-2027\" target=\"_blank\" rel=\"noopener\">Encore Taiwan</a>）。"
+ },
+ {
+  "artist": "IVE",
+  "dateLabel": "2027-01-31",
+  "sort": "2027-01-31",
+  "title": "IVE WORLD TOUR <SHOW WHAT I AM> ENCORE",
+  "venue": "首爾 KSPO Dome",
+  "url": "https://kpopgo.art/news/ive-show-what-i-am-world-tour-2026-travel-guide",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-01-31",
+  "sort": "2027-01-31",
+  "title": "J.Y. PARK CONCERT <WET> IN JAPAN（DAHYUN 特別嘉賓）",
+  "venue": "東京 Kanadevia Hall（TOKYO DOME CITY HALL）",
+  "url": "https://twicetours.com/dahyun-jy-park-tokyo/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-01-31",
+  "sort": "2027-01-31",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "巴塞隆納 Palau Sant Jordi",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "i-dle MIYEON",
+  "dateLabel": "2027-01-31",
+  "sort": "2027-01-31",
+  "title": "2027 MIYEON FAN-CON TOUR [this is MY scene]",
+  "venue": "首爾／YES24 LIVE HALL",
+  "url": "https://www.allkpop.com/article/2026/12/i-dles-miyeon-expands-seoul-fan-con-into-first-solo-tour-this-is-my-scene-across-asia",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-02-02",
+  "sort": "2027-02-02",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "巴黎 Accor Arena",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "i-dle MIYEON",
+  "dateLabel": "2027-02-11",
+  "sort": "2027-02-11",
+  "title": "2027 MIYEON FAN-CON TOUR [this is MY scene]",
+  "venue": "東京／Toyosu PIT",
+  "url": "https://www.allkpop.com/article/2026/12/i-dles-miyeon-expands-seoul-fan-con-into-first-solo-tour-this-is-my-scene-across-asia",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "KWON EUNBI（權恩妃）",
+  "dateLabel": "2027-02-13",
+  "sort": "2027-02-13",
+  "title": "2027 RBW Family Concert in Taipei",
+  "venue": "桃園林口 Linkou Arena（國立體育大學綜合體育館）",
+  "url": "https://k-popit.com/articles/2026112455832",
+  "type": "演唱會・Fancon",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載演出日期時間（2027-02-13 17:00）、地點、陣容與售票資訊，尚未公開 KWON EUNBI 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://woman.udn.com/woman/story/123164/9960006\" target=\"_blank\" rel=\"noopener\">udn 女子漾</a>）。"
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2027-02-19",
+  "sort": "2027-02-19",
+  "title": "2027 RESCENE CONCERT IN SEOUL 〈NOTES : BLOOMING〉",
+  "venue": "首爾 Olympic Park Olympic Hall",
+  "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/2H7LOLYNJNCCVE27YFKUP65BAA/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2027-02-20",
+  "sort": "2027-02-20",
+  "title": "2027 RESCENE CONCERT IN SEOUL 〈NOTES : BLOOMING〉",
+  "venue": "首爾 Olympic Park Olympic Hall",
+  "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/2H7LOLYNJNCCVE27YFKUP65BAA/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "i-dle MIYEON",
+  "dateLabel": "2027-02-20",
+  "sort": "2027-02-20",
+  "title": "2027 MIYEON FAN-CON TOUR [this is MY scene]",
+  "venue": "澳門／Broadway Theatre（澳門百老匯）",
+  "url": "https://www.allkpop.com/article/2026/12/i-dles-miyeon-expands-seoul-fan-con-into-first-solo-tour-this-is-my-scene-across-asia",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "RESCENE",
+  "dateLabel": "2027-02-21",
+  "sort": "2027-02-21",
+  "title": "2027 RESCENE CONCERT IN SEOUL 〈NOTES : BLOOMING〉",
+  "venue": "首爾 Olympic Park Olympic Hall",
+  "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/14/2H7LOLYNJNCCVE27YFKUP65BAA/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-02-26",
+  "sort": "2027-02-26",
+  "title": "Festival Internacional de la Canción de Viña del Mar 2027（JIHYO 個人演出）",
+  "venue": "智利 Viña del Mar／Quinta Vergara",
+  "url": "https://chile.travel/en/events/vina-del-mar-festival-2027/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-03-06",
+  "sort": "2027-03-06",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "東京 Tokyo Dome",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-03-07",
+  "sort": "2027-03-07",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "東京 Tokyo Dome",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-03-11",
+  "sort": "2027-03-11",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "墨西哥城 Palacio de los Deportes",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ITZY",
+  "dateLabel": "2027-03-12",
+  "sort": "2027-03-12",
+  "title": "2027 時代櫻花季",
+  "venue": "高雄 夢時代對面廣場",
+  "url": "https://www.mk.co.kr/en/hot-issues/12241014",
+  "type": "音樂祭・拼盤",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載活動日期、地點、卡司與售票資訊，尚未公開 ITZY 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://news.tvbs.com.tw/entertainment/music/4068871\" target=\"_blank\" rel=\"noopener\">TVBS</a>、<a href=\"https://www.businessweekly.com.tw/style/blog/3023830\" target=\"_blank\" rel=\"noopener\">商周</a>）。"
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2027-03-12",
+  "sort": "2027-03-12",
+  "title": "2026-2027 izna Concert Tour: WHO DAT GIRL? in JAPAN",
+  "venue": "福岡 Zepp Fukuoka",
+  "url": "https://www.allkpop.com/article/2026/09/izna-announce-four-city-japan-tour-who-dat-girl-at-their-debut-showcase",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ILLIT",
+  "dateLabel": "2027-03-13～2027-03-14",
+  "sort": "2027-03-13",
+  "title": "2027 Show! Music Core in JAPAN（ILLIT 出演日未公布）",
+  "venue": "埼玉 Belluna Dome",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/28/FJ5NDX4UY5CXJLBUJEBPKNUOMM/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "NMIXX",
+  "dateLabel": "2027-03-13～2027-03-14（NMIXX 出演日未公布，兩日活動計 1 筆）",
+  "sort": "2027-03-13",
+  "title": "2027 Show! Music Core in JAPAN（第1彈陣容）",
+  "venue": "埼玉所澤／Belluna Dome",
+  "url": "https://www.soompi.com/article/1898400wpp/2027-music-core-in-japan-announces-1st-lineup",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-03-13",
+  "sort": "2027-03-13",
+  "title": "2027 7-ELEVEN 時代櫻花季 Sakura Festival（MISAMO 出演）",
+  "venue": "高雄夢時代正對面廣場",
+  "url": "https://twicetours.com/misamo-kaohsiung-sakura-festival/",
+  "type": "音樂祭・拼盤",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載活動日期與卡司，尚未公開 MISAMO 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://news.tvbs.com.tw/entertainment/music/4068871\" target=\"_blank\" rel=\"noopener\">TVBS</a>）。"
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-03-13",
+  "sort": "2027-03-13",
+  "title": "2027 Show! Music Core in JAPAN（NAYEON 主持）",
+  "venue": "埼玉 Belluna Dome",
+  "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/28/MIJKFE6SQNB73MAA3CMJ6CFB5E/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-03-14",
+  "sort": "2027-03-14",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "波哥大 El Corazón de Bogotá Arena",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "LE SSERAFIM",
+  "dateLabel": "2027-03-14",
+  "sort": "2027-03-14",
+  "title": "2027 7-ELEVEN 時代櫻花季（Sakura Festival）",
+  "venue": "高雄夢時代正對面廣場",
+  "url": "https://encoretaiwan.com/concerts/sakura-festival-kaohsiung-2027",
+  "type": "音樂祭・拼盤",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載活動日期、地點、卡司與售票資訊，尚未公開 LE SSERAFIM 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://news.tvbs.com.tw/entertainment/music/4068871\" target=\"_blank\" rel=\"noopener\">TVBS</a>、<a href=\"https://www.businessweekly.com.tw/style/blog/3023830\" target=\"_blank\" rel=\"noopener\">商周</a>）。"
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-03-14",
+  "sort": "2027-03-14",
+  "title": "2027 Show! Music Core in JAPAN（NAYEON 主持）",
+  "venue": "埼玉 Belluna Dome",
+  "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/28/MIJKFE6SQNB73MAA3CMJ6CFB5E/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2027-03-14",
+  "sort": "2027-03-14",
+  "title": "2026-2027 izna Concert Tour: WHO DAT GIRL? in JAPAN",
+  "venue": "東京 Zepp Haneda",
+  "url": "https://www.allkpop.com/article/2026/09/izna-announce-four-city-japan-tour-who-dat-girl-at-their-debut-showcase",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-03-16",
+  "sort": "2027-03-16",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "聖地牙哥 Santander Arena",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-03-18",
+  "sort": "2027-03-18",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "聖保羅 Suhai Music Hall",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-03-19",
+  "sort": "2027-03-19",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "聖保羅 Suhai Music Hall",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "ILLIT",
+  "dateLabel": "2027-03-27",
+  "sort": "2027-03-27",
+  "title": "CDTV Live! Live! 春の大感謝祭 2027（CDTV Live! Live! Spring Grand Thanksgiving Festival 2027）",
+  "venue": "橫濱 K-Arena Yokohama",
+  "url": "https://en.ssul.app/r/illit-2027-03-cdtv-spring-fes/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "LE SSERAFIM",
+  "dateLabel": "2027-03-27～2027-03-28",
+  "sort": "2027-03-27",
+  "title": "Weverse Con Festival India 2027（兩日陣容已公布，LE SSERAFIM 出演日未公布，故以一筆列示）",
+  "venue": "新德里 Outdoor Expo Site, Yashobhoomi",
+  "url": "https://billboardind.com/weverse-con-festival-india-unveils-lineup-enhypen-le-sserafim-eric-nam-and-more-headed-to-new-delhi/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2027-03-27",
+  "sort": "2027-03-27",
+  "title": "2026-2027 izna Concert Tour: WHO DAT GIRL? in JAPAN",
+  "venue": "名古屋 Zepp Nagoya",
+  "url": "https://www.allkpop.com/article/2026/09/izna-announce-four-city-japan-tour-who-dat-girl-at-their-debut-showcase",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "izna",
+  "dateLabel": "2027-03-28",
+  "sort": "2027-03-28",
+  "title": "2026-2027 izna Concert Tour: WHO DAT GIRL? in JAPAN",
+  "venue": "大阪 Zepp Namba",
+  "url": "https://www.allkpop.com/article/2026/09/izna-announce-four-city-japan-tour-who-dat-girl-at-their-debut-showcase",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-03-31",
+  "sort": "2027-03-31",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "倫敦 OVO Arena Wembley",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-02",
+  "sort": "2027-04-02",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "布魯塞爾 Forest National",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-04-03",
+  "sort": "2027-04-03",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "大阪 Kyocera Dome Osaka",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-04",
+  "sort": "2027-04-04",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "阿姆斯特丹 AFAS Live",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2027-04-04",
+  "sort": "2027-04-04",
+  "title": "2026-27 aespa LIVE TOUR - SYNK : COMPLæXITY",
+  "venue": "大阪 Kyocera Dome Osaka",
+  "url": "https://en.wikipedia.org/wiki/Synk:_Complaexity",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-11",
+  "sort": "2027-04-11",
+  "title": "2027 Coachella Valley Music and Arts Festival",
+  "venue": "Indio, California Empire Polo Club",
+  "url": "http://world.kbs.co.kr/service/contents_view.htm?board_code=&board_seq=473499&id=&lang=e&menu_cate=enternews&page=1",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-18",
+  "sort": "2027-04-18",
+  "title": "2027 Coachella Valley Music and Arts Festival",
+  "venue": "Indio, California Empire Polo Club",
+  "url": "http://world.kbs.co.kr/service/contents_view.htm?board_code=&board_seq=473499&id=&lang=e&menu_cate=enternews&page=1",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-24",
+  "sort": "2027-04-24",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "埼玉 GMO Arena Saitama（安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-25",
+  "sort": "2027-04-25",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "埼玉 GMO Arena Saitama（安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-29",
+  "sort": "2027-04-29",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "高雄 Kaohsiung Arena（高雄巨蛋，安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載高雄安可場日期與地點，尚未公開 BABYMONSTER 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://news.tvbs.com.tw/entertainment/jk-pop/4071522\" target=\"_blank\" rel=\"noopener\">TVBS</a>）。"
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-04-30",
+  "sort": "2027-04-30",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "高雄 Kaohsiung Arena（高雄巨蛋，安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": true,
+  "airport": "截至 2026-12-29 查證，公開報導僅載高雄安可場日期與地點，尚未公開 BABYMONSTER 抵台／離台日期、時間、機場航廈或航班資訊（查證來源：<a href=\"https://news.tvbs.com.tw/entertainment/jk-pop/4071522\" target=\"_blank\" rel=\"noopener\">TVBS</a>）。"
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-05-07",
+  "sort": "2027-05-07",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "首爾 KSPO Dome（安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-05-08",
+  "sort": "2027-05-08",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "首爾 KSPO Dome（安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "BABYMONSTER",
+  "dateLabel": "2027-05-09",
+  "sort": "2027-05-09",
+  "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]",
+  "venue": "首爾 KSPO Dome（安可）",
+  "url": "https://en.wikipedia.org/wiki/Choom_World_Tour",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-05-25",
+  "sort": "2027-05-25",
+  "title": "MISAMO LIVE TOUR 2027",
+  "venue": "福岡 Marine Messe Fukuoka Hall A",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/F5U26FG7ZRBFTC5PQBO3U6GT3Y/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-05-26",
+  "sort": "2027-05-26",
+  "title": "MISAMO LIVE TOUR 2027",
+  "venue": "福岡 Marine Messe Fukuoka Hall A",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/F5U26FG7ZRBFTC5PQBO3U6GT3Y/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-05-29",
+  "sort": "2027-05-29",
+  "title": "MISAMO LIVE TOUR 2027",
+  "venue": "愛知 Kuroko-kun Hall（クロコくんホール）",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/F5U26FG7ZRBFTC5PQBO3U6GT3Y/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-05-30",
+  "sort": "2027-05-30",
+  "title": "MISAMO LIVE TOUR 2027",
+  "venue": "愛知 Kuroko-kun Hall（クロコくんホール）",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/F5U26FG7ZRBFTC5PQBO3U6GT3Y/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "Hearts2Hearts",
+  "dateLabel": "2027-06-05",
+  "sort": "2027-06-05",
+  "title": "Primavera Sound Barcelona 2027",
+  "venue": "西班牙巴塞隆納 Parc del Fòrum",
+  "url": "https://barna.news/primavera-sound-barcelona-2027/",
+  "type": "音樂祭・拼盤",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-06-19",
+  "sort": "2027-06-19",
+  "title": "MISAMO LIVE TOUR 2027",
+  "venue": "大阪 Kyocera Dome Osaka",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/F5U26FG7ZRBFTC5PQBO3U6GT3Y/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ },
+ {
+  "artist": "TWICE",
+  "dateLabel": "2027-06-20",
+  "sort": "2027-06-20",
+  "title": "MISAMO LIVE TOUR 2027",
+  "venue": "大阪 Kyocera Dome Osaka",
+  "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/F5U26FG7ZRBFTC5PQBO3U6GT3Y/",
+  "type": "演唱會・Fancon",
+  "taiwan": false,
+  "airport": ""
+ }
+];
+var ARTIST_COLORS = {
+  "izna":"#db2777","IVE":"#7c3aed","KWON EUNBI（權恩妃）":"#0891b2","LE SSERAFIM":"#2563eb",
+  "BABYMONSTER":"#dc2626","aespa":"#9333ea","YENA（崔叡娜）":"#ea580c","ITZY":"#0d9488",
+  "NMIXX":"#4f46e5","i-dle MIYEON":"#be185d","i-dle MINNIE":"#b45309","KiiiKiii":"#65a30d",
+  "ILLIT":"#0284c7","Hearts2Hearts":"#e11d48","MEOVV":"#57534e","FIFTY FIFTY":"#c026d3",
+  "TWICE":"#f43f8e","RESCENE":"#16a34a"
+};
+var ARTIST_ORDER = ["izna","IVE","KWON EUNBI（權恩妃）","LE SSERAFIM","BABYMONSTER","aespa","YENA（崔叡娜）","ITZY","NMIXX","i-dle MIYEON","i-dle MINNIE","KiiiKiii","ILLIT","Hearts2Hearts","MEOVV","FIFTY FIFTY","TWICE","RESCENE"];
+var TYPES = ["演唱會・Fancon","頒獎・年末舞台","跨年舞台","音樂祭・拼盤","簽售・粉絲活動","出席活動"];
+var WD = ["週日","週一","週二","週三","週四","週五","週六"];
+
+var state = { q:"", artist:"", type:"", tw:false };
+var $ = function(id){ return document.getElementById(id); };
+
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function countBy(key,val){ return EVENTS.filter(function(e){return e[key]===val;}).length; }
+
+function makeChip(label, count, color, pressed, onClick){
+  var b=document.createElement("button");
+  b.type="button"; b.className="chip"; b.setAttribute("aria-pressed", pressed?"true":"false");
+  b.innerHTML=(color?'<span class="dot" style="background:'+color+'"></span>':"")+esc(label)+' <span class="n">'+count+'</span>';
+  b.addEventListener("click",onClick);
+  return b;
+}
+function renderChips(){
+  var ac=$("artistChips"); ac.innerHTML="";
+  ac.appendChild(makeChip("全部藝人",EVENTS.length,"",state.artist==="",function(){state.artist="";update();}));
+  ARTIST_ORDER.forEach(function(a){
+    ac.appendChild(makeChip(a,countBy("artist",a),ARTIST_COLORS[a],state.artist===a,function(){
+      state.artist=(state.artist===a?"":a); update();
+    }));
+  });
+  var tc=$("typeChips"); tc.innerHTML="";
+  tc.appendChild(makeChip("全部類型",EVENTS.length,"",state.type==="",function(){state.type="";update();}));
+  TYPES.forEach(function(t){
+    tc.appendChild(makeChip(t,countBy("type",t),"",state.type===t,function(){
+      state.type=(state.type===t?"":t); update();
+    }));
+  });
+  $("twToggle").setAttribute("aria-pressed", state.tw?"true":"false");
+}
+
+function matches(e){
+  if(state.artist && e.artist!==state.artist) return false;
+  if(state.type && e.type!==state.type) return false;
+  if(state.tw && !e.taiwan) return false;
+  if(state.q){
+    var hay=(e.artist+" "+e.title+" "+e.venue+" "+e.type+" "+e.dateLabel).toLowerCase();
+    var terms=state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    for(var i=0;i<terms.length;i++){ if(hay.indexOf(terms[i])===-1) return false; }
+  }
+  return true;
+}
+
+function dateBox(e){
+  var dates=e.dateLabel.match(/\d{4}-\d{2}-\d{2}/g)||[];
+  if(e.dateLabel.indexOf("未公布")!==-1 && e.dateLabel.indexOf("日期未公布")===0){
+    return '<div class="md tbd">未公布</div><div class="wd">本人出席日</div>';
+  }
+  if(!dates.length) return '<div class="md tbd">未公布</div>';
+  var p=dates[0].split("-"), d=new Date(+p[0],+p[1]-1,+p[2]);
+  var html='<div class="md">'+(+p[1])+"/"+(+p[2])+'</div><div class="wd">'+WD[d.getDay()]+'</div><div class="yr">'+p[0]+'</div>';
+  if(dates.length>1 && e.dateLabel.indexOf("～")!==-1){
+    var q=dates[1].split("-");
+    html+='<div class="range">～ '+(+q[1])+"/"+(+q[2])+'</div>';
+  }
+  return html;
+}
+
+function card(e){
+  var color=ARTIST_COLORS[e.artist]||"#6d28d9";
+  var h='<article class="card"><div class="datebox">'+dateBox(e)+'</div><div>';
+  h+='<div class="tags"><span class="tag"><span class="dot" style="background:'+color+'"></span>'+esc(e.artist)+'</span>'
+    +'<span class="tag type">'+esc(e.type)+'</span>'
+    +(e.taiwan?'<span class="tag tw">台灣場</span>':"")+'</div>';
+  h+='<h3>'+esc(e.title)+'</h3>';
+  h+='<p class="venue">'+esc(e.venue)+'</p>';
+  if(e.dateLabel!==e.sort){
+    h+='<p class="datelabel">'+esc(e.dateLabel)+'</p>';
+  }
+  if(e.taiwan){
+    h+='<div class="airport"><b>接送機資訊</b>　'
+      +(e.airport ? e.airport
+                  : '截至 2026-12-29 彙整時，尚未公開抵台／離台日期、時間、機場航廈或航班資訊。')
+      +'</div>';
+  }
+  if(e.url){
+    h+='<div class="card-foot"><a class="source" href="'+esc(e.url)+'" target="_blank" rel="noopener">來源連結 ↗</a></div>';
+  }
+  h+='</div></article>';
+  return h;
+}
+
+function render(){
+  var list=EVENTS.filter(matches);
+  $("resultCount").textContent="共 "+list.length+" 筆活動";
+  var hints=[];
+  if(state.artist) hints.push(state.artist);
+  if(state.type) hints.push(state.type);
+  if(state.tw) hints.push("台灣場");
+  if(state.q) hints.push("搜尋「"+state.q+"」");
+  $("resultHint").textContent=(hints.length?hints.join(" · ")+" · ":"")+"依日期排序，日期為活動當地日期";
+  $("empty").hidden=list.length>0;
+
+  var html="", curMonth="";
+  list.forEach(function(e){
+    var mk=e.sort.slice(0,7);
+    if(mk!==curMonth){
+      if(curMonth) html+="</div>";
+      curMonth=mk;
+      var inMonth=list.filter(function(x){return x.sort.slice(0,7)===mk;}).length;
+      html+='<h2 class="month">'+(+mk.slice(0,4))+" 年 "+(+mk.slice(5,7))+' 月 <span class="mn">'+inMonth+' 筆</span></h2><div class="cards">';
+    }
+    html+=card(e);
+  });
+  if(curMonth) html+="</div>";
+  $("results").innerHTML=html;
+}
+function update(){ renderChips(); render(); }
+
+$("search").addEventListener("input",function(){ state.q=this.value.trim(); render(); });
+$("twToggle").addEventListener("click",function(){ state.tw=!state.tw; update(); });
+$("clearBtn").addEventListener("click",function(){
+  state={q:"",artist:"",type:"",tw:false}; $("search").value=""; update();
+});
+update();
+</script>
+</body>
+</html>
