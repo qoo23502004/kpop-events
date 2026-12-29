@@ -54,7 +54,8 @@ aside{background:var(--surface);border:1px solid var(--line);border-radius:var(-
   html,body{height:100%}
   body{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
   header{flex:0 0 auto}
-  .layout{flex:1 1 auto;min-height:0;width:100%;align-items:stretch;padding-bottom:22px}
+  .layout{flex:1 1 auto;min-height:0;width:100%;align-items:stretch;padding-bottom:22px;
+    grid-template-rows:minmax(0,1fr)}
   aside{height:100%;min-height:0;overflow-y:scroll;overscroll-behavior:contain;
     scrollbar-width:auto;scrollbar-color:var(--muted) var(--surface2)}
   main{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:6px;
