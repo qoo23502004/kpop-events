@@ -45,7 +45,25 @@ h1{margin:0;font-size:clamp(28px,4.5vw,42px);line-height:1.2;letter-spacing:.01e
 
 /* ---------- layout ---------- */
 .layout{max-width:1240px;margin:0 auto;padding:22px 20px 8px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:26px;align-items:start}
-aside{position:sticky;top:18px;max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+aside{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+
+/* Desktop: app-style layout. The page itself never scrolls; the hero
+   stays on top and the two columns below it scroll independently,
+   so the filter column is always fully inside the viewport. */
+@media (min-width:861px){
+  html,body{height:100%}
+  body{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+  header{flex:0 0 auto}
+  .layout{flex:1 1 auto;min-height:0;width:100%;align-items:stretch;padding-bottom:22px}
+  aside{height:100%;min-height:0;overflow-y:scroll;overscroll-behavior:contain;
+    scrollbar-width:auto;scrollbar-color:var(--muted) var(--surface2)}
+  main{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:6px;
+    scrollbar-width:auto;scrollbar-color:var(--muted) var(--surface2)}
+  aside::-webkit-scrollbar,main::-webkit-scrollbar{width:12px}
+  aside::-webkit-scrollbar-track,main::-webkit-scrollbar-track{background:var(--surface2);border-radius:8px}
+  aside::-webkit-scrollbar-thumb,main::-webkit-scrollbar-thumb{background:var(--muted);border-radius:8px;border:2px solid var(--surface2)}
+  aside::-webkit-scrollbar-thumb:hover,main::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+}
 aside h2{font-size:15px;margin:20px 0 10px}
 aside h2:first-of-type{margin-top:18px}
 .search-label{font-size:15px;font-weight:700;display:block;margin-bottom:8px}
@@ -104,18 +122,18 @@ aside h2:first-of-type{margin-top:18px}
 .empty b{color:var(--ink);display:block;font-size:17px;margin-bottom:6px}
 
 /* ---------- notes / footer ---------- */
-.notes{max-width:1240px;margin:14px auto 0;padding:0 20px 40px}
+.notes{margin:28px 0 0}
 .notes-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
 .notes-box h2{margin:0 0 10px;font-size:17px}
 .notes-box ul{margin:0;padding-left:1.3em;color:var(--muted);font-size:14.5px}
 .notes-box li{margin:5px 0}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
-footer div{max-width:1240px;margin:0 auto;padding:16px 20px 26px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;margin-top:26px}
+footer div{padding:16px 2px 26px}
 
 /* ---------- mobile ---------- */
 @media (max-width:860px){
   .layout{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px}
-  aside{position:static;max-height:none;overflow-y:visible;padding:16px}
+  aside{padding:16px}
   .header-inner{padding:26px 18px 22px}
   .stat{min-width:calc(50% - 5px);flex:1}
   .card{grid-template-columns:64px minmax(0,1fr);gap:13px;padding:15px 15px}
@@ -167,9 +185,6 @@ footer div{max-width:1240px;margin:0 auto;padding:16px 20px 26px}
       <b>找不到符合的活動</b>
       試試換個關鍵字，或清除篩選看全部 109 筆。
     </div>
-  </main>
-</div>
-
 <section class="notes" aria-label="閱讀說明">
   <div class="notes-box">
     <h2>閱讀說明</h2>
@@ -183,6 +198,8 @@ footer div{max-width:1240px;margin:0 auto;padding:16px 20px 26px}
 </section>
 
 <footer><div>K-pop 活動追蹤 · 資料彙整於 2026-12-29 · 每筆活動附來源連結</div></footer>
+  </main>
+</div>
 
 <script>
 var EVENTS = [
