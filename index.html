@@ -1468,6 +1468,23 @@ function renderChips(){
   $("twToggle").setAttribute("aria-pressed", state.tw?"true":"false");
 }
 
+function escapeRegExp(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"); }
+function termMatches(hay, term){
+  /* 英文/數字關鍵字須為完整單字（前後不可接英文字母或數字），
+     避免搜 IVE 命中 LIVE、ANNIVERSARY 裡的 ive；
+     中文等非 ASCII 關鍵字維持子字串比對。 */
+  var parts=term.match(/[a-z0-9]+|[^\x00-\x7F]+/g);
+  if(!parts) return hay.indexOf(term)!==-1;
+  for(var i=0;i<parts.length;i++){
+    if(/^[a-z0-9]+$/.test(parts[i])){
+      var re=new RegExp("(?:^|[^a-z0-9])"+escapeRegExp(parts[i])+"(?:$|[^a-z0-9])");
+      if(!re.test(hay)) return false;
+    }else if(hay.indexOf(parts[i])===-1){
+      return false;
+    }
+  }
+  return true;
+}
 function matches(e){
   if(state.artist && e.artist!==state.artist) return false;
   if(state.type && e.type!==state.type) return false;
@@ -1475,7 +1492,7 @@ function matches(e){
   if(state.q){
     var hay=(e.artist+" "+e.title+" "+e.venue+" "+e.type+" "+e.dateLabel).toLowerCase();
     var terms=state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    for(var i=0;i<terms.length;i++){ if(hay.indexOf(terms[i])===-1) return false; }
+    for(var i=0;i<terms.length;i++){ if(!termMatches(hay,terms[i])) return false; }
   }
   return true;
 }
