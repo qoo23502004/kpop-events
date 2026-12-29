@@ -184,9 +184,9 @@ footer div{padding:16px 2px 26px}
     </div>
     <p class="lede">20 組藝人公開演出與出席活動清單（含各團成員個人演出與出席，歸在所屬團名下、標題註明成員名），期間 2026 年 12 月 29 日至 2027 年 6 月 29 日。演唱會、粉絲見面會、音樂祭、頒獎典禮與年末舞台、簽售等公開活動一併收錄，快閃店僅收韓國與台灣。</p>
     <div class="stats" aria-label="清單概要">
-      <div class="stat"><b>141 筆</b><span>活動總數</span></div>
+      <div class="stat"><b id="statTotal">138 筆</b><span>活動總數</span></div>
       <div class="stat"><b>20 組</b><span>追蹤藝人</span></div>
-      <div class="stat"><b>14 筆</b><span>台灣場活動</span></div>
+      <div class="stat"><b id="statTaiwan">14 筆</b><span>台灣場活動</span></div>
       <div class="stat"><b>2026-12-30</b><span>最後更新 01:21 CST</span></div>
     </div>
   </div>
@@ -211,12 +211,12 @@ footer div{padding:16px 2px 26px}
   <main>
     <div class="result-bar">
       <span class="count" id="resultCount" role="status" aria-live="polite"></span>
-      <span class="hint" id="resultHint">依日期排序，日期為活動當地日期</span>
+      <span class="hint" id="resultHint">依日期排序，日期為活動當地日期；日期已過的活動會自動移除</span>
     </div>
     <div id="results"></div>
     <div class="empty" id="empty" hidden>
       <b>找不到符合的活動</b>
-      試試換個關鍵字，或清除篩選看全部 141 筆。
+      試試換個關鍵字，或清除篩選看全部 <span id="emptyTotal">138</span> 筆。
     </div>
 <p class="last-updated">資料最後更新時間：<b>2026-12-30 01:21</b>（台灣時間）</p>
 
@@ -226,16 +226,6 @@ footer div{padding:16px 2px 26px}
 
 <script>
 var EVENTS = [
- {
-  "artist": "RESCENE",
-  "dateLabel": "2026-12-29",
-  "sort": "2026-12-29",
-  "title": "2026 MBC 演藝大賞（MINAMI 主持、WONI 頒獎）",
-  "venue": "首爾上岩 MBC Media Center 公開廳",
-  "url": "https://www.diarypoint.com/en/news/8620/2026-kbs-mbc-sbs-entertainment-awards-dates-times-mcs-streaming",
-  "type": "頒獎・年末舞台",
-  "taiwan": false
- },
  {
   "artist": "TWICE",
   "dateLabel": "2026-12-29～2027-03-31",
@@ -265,26 +255,6 @@ var EVENTS = [
   "url": "https://www.popdaily.com.tw/press/1693594",
   "type": "快閃店",
   "taiwan": true
- },
- {
-  "artist": "i-dle",
-  "dateLabel": "2026-12-29",
-  "sort": "2026-12-29",
-  "title": "SOYEON 2026 MBC 演藝大賞祝賀舞台（與 Kian84 合唱《퇴사할게여》首次公開）",
-  "venue": "首爾上岩 MBC Media Center 公開廳",
-  "url": "https://sports.donga.com/article/all/20261229/135287417/1",
-  "type": "頒獎・年末舞台",
-  "taiwan": false
- },
- {
-  "artist": "NMIXX",
-  "dateLabel": "2026-12-29",
-  "sort": "2026-12-29",
-  "title": "HAEWON 2026 MBC 演藝大賞頒獎人出席",
-  "venue": "首爾上岩 MBC Media Center 公開廳",
-  "url": "https://www.etoday.co.kr/news/view/2666542?trc=main_list_news",
-  "type": "出席活動",
-  "taiwan": false
  },
  {
   "artist": "ILLIT",
@@ -1637,6 +1607,55 @@ var EVENTS = [
   "taiwan": false
  }
 ];
+
+/* ---------- 已過期活動自動移除 ----------
+   頁面載入時以台灣時間的今天判斷：活動結束日（多日活動、快閃店
+   以區間結束日為準）早於今天就不再顯示，活動總數、台灣場筆數與
+   各篩選筆數同步扣除；日期未公布（sort 為空）一律保留。
+   同步資料時也不要保留已過期筆；即使同步進來，載入時仍會在這裡濾掉。 */
+function taipeiToday(){
+  try{
+    var parts=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+    var y="",m="",d="";
+    parts.forEach(function(p){
+      if(p.type==="year") y=p.value;
+      else if(p.type==="month") m=p.value;
+      else if(p.type==="day") d=p.value;
+    });
+    if(y&&m&&d) return y+"-"+m+"-"+d;
+  }catch(e){}
+  var t=new Date(Date.now()+8*60*60*1000);
+  function pad(n){ return (n<10?"0":"")+n; }
+  return t.getUTCFullYear()+"-"+pad(t.getUTCMonth()+1)+"-"+pad(t.getUTCDate());
+}
+function eventEndDate(e){
+  var label=String(e.dateLabel||"");
+  if(!e.sort || label.indexOf("日期未公布")===0) return ""; /* 日期未公布，保留 */
+  /* 只看括號前的日期區間，括號內的報名／預告日期不算活動結束日 */
+  var head=label.split(/[（(]/)[0];
+  var dates=head.match(/\d{4}-\d{2}-\d{2}/g)||[];
+  var end=e.sort;
+  dates.forEach(function(d){ if(d>end) end=d; });
+  /* 區間結束日簡寫，如 2027-03-13～14、2026-12-31～1/1 */
+  if(dates.length===1){
+    var abbr=head.match(/～\s*(?:(\d{1,2})[\/月])?(\d{1,2})日?\s*$/);
+    if(abbr){
+      var sy=+e.sort.slice(0,4), sm=+e.sort.slice(5,7);
+      var em=abbr[1]?+abbr[1]:sm, ed=+abbr[2];
+      var ey=(em<sm)?sy+1:sy;
+      function pad2(n){ return (n<10?"0":"")+n; }
+      var cand=ey+"-"+pad2(em)+"-"+pad2(ed);
+      if(cand>end) end=cand;
+    }
+  }
+  return end;
+}
+var TODAY_TAIPEI=taipeiToday();
+EVENTS=EVENTS.filter(function(e){
+  var end=eventEndDate(e);
+  return !end || end>=TODAY_TAIPEI;
+});
+
 var ARTIST_COLORS = {
   "izna":"#db2777","IVE":"#7c3aed","KWON EUNBI（權恩妃）":"#0891b2","LE SSERAFIM":"#2563eb",
   "BABYMONSTER":"#dc2626","aespa":"#9333ea","YENA（崔叡娜）":"#ea580c","ITZY":"#0d9488",
@@ -1677,6 +1696,12 @@ function renderChips(){
     }));
   });
   $("twToggle").setAttribute("aria-pressed", state.tw?"true":"false");
+  /* 統計筆數以濾掉已過期活動後的清單為準 */
+  var twCount=EVENTS.filter(function(e){return e.taiwan;}).length;
+  $("twToggle").textContent="只看台灣場（"+twCount+" 筆）";
+  if($("statTotal")) $("statTotal").textContent=EVENTS.length+" 筆";
+  if($("statTaiwan")) $("statTaiwan").textContent=twCount+" 筆";
+  if($("emptyTotal")) $("emptyTotal").textContent=EVENTS.length;
 }
 
 function escapeRegExp(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"); }
@@ -1749,7 +1774,7 @@ function render(){
   if(state.type) hints.push(state.type);
   if(state.tw) hints.push("台灣場");
   if(state.q) hints.push("搜尋「"+state.q+"」");
-  $("resultHint").textContent=(hints.length?hints.join(" · ")+" · ":"")+"依日期排序，日期為活動當地日期";
+  $("resultHint").textContent=(hints.length?hints.join(" · ")+" · ":"")+"依日期排序，日期為活動當地日期；日期已過的活動會自動移除";
   $("empty").hidden=list.length>0;
 
   var html="", curMonth="";
