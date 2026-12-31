@@ -151,6 +151,7 @@ aside h2:first-of-type{margin-top:18px}
   padding:7px 16px;border-radius:999px;background:var(--accent);color:var(--accent-ink);
   font-size:15px;font-weight:800;line-height:1.35;text-decoration:none}
 .ticket-link:hover{text-decoration:underline}
+.ticket-link + .ticket-link{margin-left:8px}
 .card-foot{margin-top:10px}
 .source{display:inline-flex;align-items:center;min-height:36px;padding:4px 2px;font-size:14px;font-weight:600;text-decoration:none}
 .source:hover{text-decoration:underline}
@@ -200,10 +201,10 @@ footer div{padding:16px 2px 26px}
     </div>
     <p class="lede">20 組藝人公開演出與出席活動清單（含各團成員個人演出與出席，歸在所屬團名下、標題註明成員名），期間 2026 年 12 月 29 日至 2027 年 6 月 29 日。演唱會、粉絲見面會、音樂祭、頒獎典禮與年末舞台、簽售等公開活動一併收錄，快閃店僅收韓國與台灣。</p>
     <div class="stats" aria-label="清單概要">
-      <div class="stat"><b id="statTotal">147 筆</b><span>活動總數</span></div>
+      <div class="stat"><b id="statTotal">149 筆</b><span>活動總數</span></div>
       <div class="stat"><b>20 組</b><span>追蹤藝人</span></div>
       <div class="stat"><b id="statTaiwan">17 筆</b><span>台灣場活動</span></div>
-      <div class="stat"><b>2026-12-31</b><span>最後更新 15:40 CST</span></div>
+      <div class="stat"><b>2026-12-31</b><span>最後更新 16:18 CST</span></div>
     </div>
   </div>
 </header>
@@ -232,16 +233,26 @@ footer div{padding:16px 2px 26px}
     <div id="results"></div>
     <div class="empty" id="empty" hidden>
       <b>找不到符合的活動</b>
-      試試換個關鍵字，或清除篩選看全部 <span id="emptyTotal">147</span> 筆。
+      試試換個關鍵字，或清除篩選看全部 <span id="emptyTotal">149</span> 筆。
     </div>
-<p class="last-updated">資料最後更新時間：<b>2026-12-31 15:40</b>（台灣時間）</p>
+<p class="last-updated">資料最後更新時間：<b>2026-12-31 16:18</b>（台灣時間）</p>
 
-<footer><div>K-pop 活動追蹤 · 資料最後更新於 2026-12-31 15:40（台灣時間） · 每筆活動附來源連結</div></footer>
+<footer><div>K-pop 活動追蹤 · 資料最後更新於 2026-12-31 16:18（台灣時間） · 每筆活動附來源連結</div></footer>
   </main>
 </div>
 
 <script>
 var EVENTS = [
+ {
+  "artist": "IVE",
+  "dateLabel": "2026-12-16～結束日未公布（售完為止；期間待官方確認）",
+  "sort": "2026-12-16",
+  "title": "（未確認期間）POP MART × IVE「Fall into Sweetness MINIVE」江南站旗艦店快閃活動（藝人本人出席未公布；含簽名小卡刮刮券活動）",
+  "venue": "首爾 POP MART 江南站旗艦店（437 Gangnam-daero，Seocho-gu）",
+  "url": "https://insideseoul.app/magazine/pop-mart-ive-minive-gangnam-encore-2026-2027",
+  "type": "快閃店",
+  "taiwan": false
+ },
  {
   "artist": "LE SSERAFIM",
   "dateLabel": "2026-12-17～2027-01-03（台灣時間）",
@@ -1143,6 +1154,19 @@ var EVENTS = [
   "taiwan": false
  },
  {
+  "artist": "i-dle",
+  "dateLabel": "2027-01-26",
+  "sort": "2027-01-26",
+  "title": "9th Mini Album [We made] 澳門線下簽名會",
+  "venue": "澳門",
+  "url": "https://www.instagram.com/p/DhmiJx0mHt0/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false,
+  "applicationLabel": "2026-12-31 14:00～2027-01-04 23:59（GMT+8，澳門／台灣時間）",
+  "applicationUrl": "https://forms.gle/8wwpbXAo4QQZUwwo6",
+  "purchaseUrl": "https://reurl.cc/zoZZ3p"
+ },
+ {
   "artist": "aespa",
   "dateLabel": "2027-01-26",
   "sort": "2027-01-26",
@@ -1291,10 +1315,10 @@ var EVENTS = [
   "sort": "2027-01-31",
   "title": "迷你 4 輯《PULSE》發行紀念面對面簽售（Music&Drama，抽選制；同日簽售後另有視訊通話活動）",
   "venue": "",
-  "url": "https://www.musicndrama.com/winner/?bmode=view&idx=177070972",
+  "url": "https://www.musicndrama.com/01_31",
   "type": "簽售・粉絲活動",
   "taiwan": false,
-  "applicationLabel": "2026-12-14 15:00～2026-12-16 23:59（KST）",
+  "applicationLabel": "2026-12-14 14:00（台灣時間）／15:00（KST）～2026-12-16 22:59（台灣時間）／23:59（KST）",
   "purchaseUrl": "https://www.musicndrama.com/01_31"
  },
  {
@@ -1916,11 +1940,11 @@ var EVENTS = [
  },
  {
   "artist": "Hearts2Hearts",
-  "dateLabel": "2027-06-05",
-  "sort": "2027-06-05",
+  "dateLabel": "2027-06-03～2027-06-05（出演日未公布）",
+  "sort": "2027-06-03",
   "title": "Primavera Sound Barcelona 2027",
   "venue": "西班牙巴塞隆納 Parc del Fòrum",
-  "url": "https://barna.news/primavera-sound-barcelona-2027/",
+  "url": "https://www.kpopcal.com/artist/hearts2hearts",
   "type": "音樂祭・拼盤",
   "taiwan": false,
   "ticketUrl": "https://www.primaverasound.com/en/tickets-info-barcelona",
@@ -2018,7 +2042,7 @@ function taipeiToday(){
 }
 function eventEndDate(e){
   var label=String(e.dateLabel||"");
-  if(!e.sort || label.indexOf("日期未公布")===0) return ""; /* 日期未公布，保留 */
+  if(!e.sort || label.indexOf("日期未公布")===0 || label.indexOf("結束日未公布")!==-1) return ""; /* 日期／結束日未公布，保留 */
   if(e.end) return e.end; /* 主網站同步的結束日（多日／快閃店以此為準） */
   /* 只看括號前的日期區間，括號內的報名／預告日期不算活動結束日 */
   var head=label.split(/[（(]/)[0];
@@ -2168,7 +2192,7 @@ function dateBox(e){
    卡片不另外寫場地說明。 */
 function ticketInfo(e){
   var hasTicket=!!(e.ticketUrl||e.memberRegistrationLabel||e.memberPresaleLabel||e.generalSaleLabel);
-  var hasApplication=!!(e.applicationLabel||e.purchaseUrl);
+  var hasApplication=!!(e.applicationLabel||e.purchaseUrl||e.applicationUrl);
   if(!hasTicket && !hasApplication) return "";
   function row(label,value){
     return value?'<div class="row"><dt>'+label+'</dt><dd>'+esc(value)+'</dd></div>':"";
@@ -2190,9 +2214,13 @@ function ticketInfo(e){
     h+='<div><h4>簽售應募</h4><dl>'
       +row("應募期間",e.applicationLabel)
       +'</dl>';
+    if(e.applicationUrl){
+      h+='<a class="ticket-link" href="'+esc(e.applicationUrl)+'" target="_blank" rel="noopener"'
+        +' aria-label="'+esc(e.artist+" "+e.title)+' 的應募表單">前往應募表單 ↗</a>';
+    }
     if(e.purchaseUrl){
       h+='<a class="ticket-link" href="'+esc(e.purchaseUrl)+'" target="_blank" rel="noopener"'
-        +' aria-label="'+esc(e.artist+" "+e.title)+' 的購買／應募頁面">前往購買／應募 ↗</a>';
+        +' aria-label="'+esc(e.artist+" "+e.title)+' 的購買／應募頁面">'+(e.applicationUrl?"前往購買 ↗":"前往購買／應募 ↗")+'</a>';
     }
     h+='</div>';
   }
