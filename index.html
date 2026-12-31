@@ -136,6 +136,18 @@ aside h2:first-of-type{margin-top:18px}
 .card h3{margin:0 0 5px;font-size:16.5px;line-height:1.45}
 .venue{margin:0;color:var(--muted);font-size:14.5px}
 .datelabel{margin:3px 0 0;color:var(--muted);font-size:13.5px}
+/* 售票資訊／簽售應募（有公布才顯示，與主網站相同欄位） */
+.ticket-info{margin-top:12px;background:var(--surface2);border-radius:12px;padding:12px 14px;
+  display:grid;gap:12px}
+.ticket-info h4{margin:0 0 4px;font-size:14px;font-weight:800;color:var(--muted)}
+.ticket-info dl{margin:0;display:grid;gap:2px}
+.ticket-info .row{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px}
+.ticket-info dt{flex:none;font-size:14px;font-weight:800}
+.ticket-info dd{margin:0;flex:1 1 12rem;min-width:0;font-size:15px;font-weight:700;overflow-wrap:anywhere}
+.ticket-link{display:inline-flex;align-items:center;min-height:40px;margin-top:8px;
+  padding:7px 16px;border-radius:999px;background:var(--accent);color:var(--accent-ink);
+  font-size:15px;font-weight:800;line-height:1.35;text-decoration:none}
+.ticket-link:hover{text-decoration:underline}
 .card-foot{margin-top:10px}
 .source{display:inline-flex;align-items:center;min-height:36px;padding:4px 2px;font-size:14px;font-weight:600;text-decoration:none}
 .source:hover{text-decoration:underline}
@@ -234,7 +246,8 @@ var EVENTS = [
   "venue": "台北 新光三越台北南西店1館9樓",
   "url": "https://weverse.io/lesserafim/notice/41418",
   "type": "快閃店",
-  "taiwan": true
+  "taiwan": true,
+  "end": "2027-01-03"
  },
  {
   "artist": "ILLIT",
@@ -244,7 +257,8 @@ var EVENTS = [
   "venue": "台北 新光三越台北南西店1館9樓",
   "url": "https://weverse.io/lesserafim/notice/41418",
   "type": "快閃店",
-  "taiwan": true
+  "taiwan": true,
+  "end": "2027-01-03"
  },
  {
   "artist": "TWICE",
@@ -254,7 +268,8 @@ var EVENTS = [
   "venue": "台北 7-ELEVEN 長北門市（中山區長春路11號）、巨蛋門市（信義區忠孝東路四段500-2號）",
   "url": "https://supertaste.tvbs.com.tw/food/363171",
   "type": "快閃店",
-  "taiwan": true
+  "taiwan": true,
+  "end": "2027-03-31"
  },
  {
   "artist": "QWER",
@@ -264,7 +279,8 @@ var EVENTS = [
   "venue": "首爾 DDP Showroom（Design Lab 1F）",
   "url": "https://en.travie.com/news/articleView.html?idxno=931",
   "type": "快閃店",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2026-12-31"
  },
  {
   "artist": "BABYMONSTER",
@@ -274,7 +290,8 @@ var EVENTS = [
   "venue": "台北 中山 PPP 時尚藝文空間（臺北市中山區中山北路二段26巷2號1樓）",
   "url": "https://www.popdaily.com.tw/press/1693594",
   "type": "快閃店",
-  "taiwan": true
+  "taiwan": true,
+  "end": "2027-01-04"
  },
  {
   "artist": "TWICE",
@@ -284,7 +301,8 @@ var EVENTS = [
   "venue": "台北 新光三越台北信義新天地 A9 9F",
   "url": "https://vook.space/zh/32/twice-2027",
   "type": "快閃店",
-  "taiwan": true
+  "taiwan": true,
+  "end": "2027-01-10"
  },
  {
   "artist": "izna",
@@ -331,8 +349,8 @@ var EVENTS = [
   "dateLabel": "2026-12-31",
   "sort": "2026-12-31",
   "title": "2026 MBC 歌謠大祭典：SHOUT OUT",
-  "venue": "高陽一山／MBC Dream Center 等",
-  "url": "https://tripkculture.com/posts/sbs-gayo-daejeon-mbc-gayo-daejejeon-2026",
+  "venue": "高陽一山 MBC Dream Center 公開廳",
+  "url": "https://www.soompi.com/article/1899265wpp",
   "type": "頒獎・年末舞台",
   "taiwan": false
  },
@@ -397,16 +415,6 @@ var EVENTS = [
   "taiwan": false
  },
  {
-  "artist": "aespa",
-  "dateLabel": "2026-12-31（CNN 全球跨年中繼台灣時間 20:00 起，aespa 登場時段未公布）",
-  "sort": "2026-12-31",
-  "title": "CNN《New Year's Eve Live: Around the World》aespa 登場預定（演出／訪談形式未公布）",
-  "venue": "未公布（CNN 全球跨年中繼）",
-  "url": "https://www.cnn.com/pressroom/cnn/2026/12/14/cnn-rings-in-2027-with-anderson-cooper-and-andy-cohen-celebrating-10-years-of-new-years-eve?cid=external-feeds_iluminar_meta",
-  "type": "跨年舞台",
-  "taiwan": false
- },
- {
   "artist": "QWER",
   "dateLabel": "2026-12-31 19:00 KST～2027-01-01 03:00 KST",
   "sort": "2026-12-31",
@@ -423,16 +431,6 @@ var EVENTS = [
   "title": "2026 SEOULCon – Billboard Korea NIGHT: COUNTDOWN（SOYEON 個人演出）",
   "venue": "首爾 DDP Art Hall 1",
   "url": "https://www.seoulcity.co.kr/news/articleView.html?idxno=553626",
-  "type": "跨年舞台",
-  "taiwan": false
- },
- {
-  "artist": "i-dle",
-  "dateLabel": "2026-12-31 19:30（台灣時間，兩台同時間播出；出演形式未公布）",
-  "sort": "2026-12-31",
-  "title": "YUQI（宋雨琦）雙台跨年個人演出：《更好2027浙江衛視跨年演唱會》＋《夢圓東方·2027東方衛視跨年盛典》",
-  "venue": "浙江衢州市體育中心／上海梅賽德斯-奔馳文化中心",
-  "url": "https://feng.ifeng.com/c/8zDer0ce680",
   "type": "跨年舞台",
   "taiwan": false
  },
@@ -477,6 +475,28 @@ var EVENTS = [
   "taiwan": false
  },
  {
+  "artist": "i-dle",
+  "dateLabel": "2026-12-31 19:30（台灣時間）",
+  "sort": "2026-12-31",
+  "title": "YUQI（宋雨琦）《更好2027浙江衛視跨年演唱會》個人演出",
+  "venue": "浙江衢州市體育中心／上海梅賽德斯-奔馳文化中心",
+  "url": "https://feng.ifeng.com/c/8zDer0ce680",
+  "type": "跨年舞台",
+  "taiwan": false,
+  "end": "2026-12-31"
+ },
+ {
+  "artist": "aespa",
+  "dateLabel": "2026-12-31（CNN 全球跨年中繼台灣時間 20:00 起，aespa 登場時段未公布）",
+  "sort": "2026-12-31",
+  "title": "CNN《New Year's Eve Live: Around the World》aespa 登場預定（演出／訪談形式未公布）",
+  "venue": "未公布（CNN 全球跨年中繼）",
+  "url": "https://www.cnn.com/pressroom/cnn/2026/12/14/cnn-rings-in-2027-with-anderson-cooper-and-andy-cohen-celebrating-10-years-of-new-years-eve?cid=external-feeds_iluminar_meta",
+  "type": "跨年舞台",
+  "taiwan": false,
+  "end": "2026-12-31"
+ },
+ {
   "artist": "QWER",
   "dateLabel": "2027-01-01 00:06 KST 起（活動 2026-12-31 21:30～2027-01-01 00:30 KST）",
   "sort": "2027-01-01",
@@ -511,7 +531,7 @@ var EVENTS = [
   "dateLabel": "2027-01-02",
   "sort": "2027-01-02",
   "title": "CHAERYEONG《Lovesick》面對面簽售（抽選制）",
-  "venue": "北京（場地未公布）",
+  "venue": "北京",
   "url": "https://www.kpopcomebacks.com/fansigns/",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -531,7 +551,7 @@ var EVENTS = [
   "dateLabel": "2027-01-03",
   "sort": "2027-01-03",
   "title": "CHAERYEONG《Lovesick》北京面對面簽售＆合照／Bakery Event（MAKESTAR，抽選制；簽售當地時間 12:00 起）",
-  "venue": "北京（確切場地僅通知中選者）",
+  "venue": "北京",
   "url": "https://eungmo.app/events/makestar-22841",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -544,7 +564,8 @@ var EVENTS = [
   "venue": "新北 Zepp New Taipei（新莊區新北大道四段3號8樓，宏匯廣場）",
   "url": "https://djbcard.com/nmixx-stay-connected-package/",
   "type": "簽售・粉絲活動",
-  "taiwan": true
+  "taiwan": true,
+  "end": "2027-01-07"
  },
  {
   "artist": "BABYMONSTER",
@@ -700,11 +721,12 @@ var EVENTS = [
   "artist": "ITZY",
   "dateLabel": "2027-01-15（簽售香港時間 17:00 起、合照 19:00 起）",
   "sort": "2027-01-15",
-  "title": "（未確認）CHAERYEONG《Lovesick》FANSIGN & PHOTO EVENT IN HONG KONG（面對面簽售＋合照，MAKESTAR 抽選制；來源為 MAKESTAR 公告轉載彙整，未查得官方頁面交叉證實）",
-  "venue": "香港（確切場地僅通知中選者）",
+  "title": "CHAERYEONG《Lovesick》FANSIGN & PHOTO EVENT IN HONG KONG（面對面簽售＋合照，MAKESTAR 抽選制）",
+  "venue": "香港",
   "url": "https://eungmo.app/events/makestar-23067",
   "type": "簽售・粉絲活動",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-01-15"
  },
  {
   "artist": "izna",
@@ -777,16 +799,6 @@ var EVENTS = [
   "taiwan": false
  },
  {
-  "artist": "NMIXX",
-  "dateLabel": "2027-01-16",
-  "sort": "2027-01-16",
-  "title": "（未確認）D Awards 2027（NMIXX 獲 Best Group 女團人氣賞、SULLYOON 獲 idolpick Global Choice 女藝人賞；主辦未公布 NMIXX 出席／演出，演出陣容名單中亦未列 NMIXX，出席待官方確認）",
-  "venue": "仁川 Namdong Gymnasium（南洞體育館）",
-  "url": "https://sports.donga.com/article/all/20261224/135261280/1",
-  "type": "頒獎・年末舞台",
-  "taiwan": false
- },
- {
   "artist": "ITZY",
   "dateLabel": "2027-01-16（大邱舞台問候；當晚另赴釜山電影殿堂 mini GV）",
   "sort": "2027-01-16",
@@ -800,9 +812,9 @@ var EVENTS = [
   "artist": "ITZY",
   "dateLabel": "2027-01-16",
   "sort": "2027-01-16",
-  "title": "（未確認）CHAERYEONG《Lovesick》香港面對面簽售（MAKESTAR，抽選制；來源為簽售彙整站，未查得官方頁面交叉證實，另有較早來源提及 1/15 場次，日期待官方確認）",
-  "venue": "香港（確切場地僅通知中選者）",
-  "url": "https://gogokpop.com/ko/article/2749",
+  "title": "CHAERYEONG《Lovesick》香港面對面簽售（MAKESTAR，抽選制）",
+  "venue": "香港",
+  "url": "https://www.kpopcomebacks.com/fansigns/",
   "type": "簽售・粉絲活動",
   "taiwan": false
  },
@@ -810,9 +822,9 @@ var EVENTS = [
   "artist": "NMIXX",
   "dateLabel": "2027-01-16",
   "sort": "2027-01-16",
-  "title": "（未確認）NMIXX《Strange Muse》MAKESTAR 面對面簽售（抽選制；來源為簽售彙整站，未查得官方頁面交叉證實）",
-  "venue": "地點未公布（確切場地僅通知中選者）",
-  "url": "https://note.com/cute_koala164/n/nbe434c411f72",
+  "title": "NMIXX《Strange Muse》MAKESTAR 面對面簽售（抽選制，韓服概念）",
+  "venue": "韓國",
+  "url": "https://eungmo.app/events/makestar-23020",
   "type": "簽售・粉絲活動",
   "taiwan": false
  },
@@ -825,6 +837,17 @@ var EVENTS = [
   "url": "https://jp.owndays.com/th/en/information/1125",
   "type": "出席活動",
   "taiwan": false
+ },
+ {
+  "artist": "NMIXX",
+  "dateLabel": "2027-01-16",
+  "sort": "2027-01-16",
+  "title": "（未確認）D Awards 2027（NMIXX 獲 Best Group 女團人氣賞、SULLYOON 獲 idolpick Global Choice 女藝人賞；主辦未公布 NMIXX 出席／演出，演出陣容名單中亦未列 NMIXX，出席待官方確認）",
+  "venue": "仁川 Namdong Gymnasium（南洞體育館）",
+  "url": "https://sports.donga.com/article/all/20261224/135261280/1",
+  "type": "頒獎・年末舞台",
+  "taiwan": false,
+  "end": "2027-01-16"
  },
  {
   "artist": "izna",
@@ -861,7 +884,7 @@ var EVENTS = [
   "dateLabel": "2027-01-17",
   "sort": "2027-01-17",
   "title": "NMIXX 6th EP《Strange Muse》台北線下簽售（K-MONSTAR，抽選制；同日團體簽售後另有 1:1 簽售／拍立得活動）",
-  "venue": "台北（確切場地僅通知中選者）",
+  "venue": "台北",
   "url": "https://www.kmonstar.com.tw/blogs/得獎者名單/得獎者名單宣布-winner-announcement-nmixx-6th-ep-strange-muse-offline-fan-sign-event-in-taipei",
   "type": "簽售・粉絲活動",
   "taiwan": true
@@ -890,8 +913,8 @@ var EVENTS = [
   "artist": "LE SSERAFIM",
   "dateLabel": "2027-01-23",
   "sort": "2027-01-23",
-  "title": "日本出道 4 週年 Celebration Greeting 粉絲活動（《Made My Night》購買者抽選制；具體場地僅通知中選者）",
-  "venue": "大阪市內（場地未公開）",
+  "title": "日本出道 4 週年 Celebration Greeting 粉絲活動（《Made My Night》購買者抽選制）",
+  "venue": "大阪市內",
   "url": "https://www.le-sserafim.jp/news/555c78286abe",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -901,7 +924,7 @@ var EVENTS = [
   "dateLabel": "2027-01-23",
   "sort": "2027-01-23",
   "title": "CHAERYEONG《Lovesick》FANSIGN & PHOTO EVENT in TAIPEI（面對面簽售＋1:1 合照，抽選制）",
-  "venue": "台北（場地未公布）",
+  "venue": "台北",
   "url": "https://www.threads.com/@xuan19971114/post/Dgt5l3aFeaV",
   "type": "簽售・粉絲活動",
   "taiwan": true
@@ -911,7 +934,7 @@ var EVENTS = [
   "dateLabel": "2027-01-23",
   "sort": "2027-01-23",
   "title": "EP《Looks Can Kill》一直娱北京線下簽售會（抽選制；REI 不參與現場簽售）",
-  "venue": "北京非公開場地（確切場地未公布）",
+  "venue": "北京",
   "url": "https://www.sina.cn/news/detail/5380042705864202.html",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -930,9 +953,9 @@ var EVENTS = [
   "artist": "NMIXX",
   "dateLabel": "2027-01-23",
   "sort": "2027-01-23",
-  "title": "（未確認）NMIXX《Strange Muse》MAKESTAR 面對面簽售（抽選制；來源為簽售彙整站，未查得官方頁面交叉證實）",
-  "venue": "地點未公布（確切場地僅通知中選者）",
-  "url": "https://gogokpop.com/ko/article/2819",
+  "title": "NMIXX《Strange Muse》MAKESTAR 面對面簽售（抽選制，本專輯最後一場簽售）",
+  "venue": "韓國",
+  "url": "https://eungmo.app/events/makestar-23070",
   "type": "簽售・粉絲活動",
   "taiwan": false
  },
@@ -941,7 +964,7 @@ var EVENTS = [
   "dateLabel": "2027-01-23",
   "sort": "2027-01-23",
   "title": "NAYEON《NA-sty》發行紀念日本對面粉絲活動（JYP Japan 官方商店購買者抽選制）",
-  "venue": "日本（確切城市／場地未查得公開資訊，僅通知中選者）",
+  "venue": "日本",
   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16272651",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -954,14 +977,15 @@ var EVENTS = [
   "venue": "高陽 KINTEX 第2展覽館 8號廳",
   "url": "https://kpoploom.com/events/afterimage-x-odd-youth-still-loud-x-apdo/2027-01-23",
   "type": "音樂祭・拼盤",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-01-24"
  },
  {
   "artist": "LE SSERAFIM",
   "dateLabel": "2027-01-24",
   "sort": "2027-01-24",
-  "title": "日本出道 4 週年 Celebration Greeting 粉絲活動（《Made My Night》購買者抽選制；具體場地僅通知中選者）",
-  "venue": "東京都內（場地未公開）",
+  "title": "日本出道 4 週年 Celebration Greeting 粉絲活動（《Made My Night》購買者抽選制）",
+  "venue": "東京都內",
   "url": "https://www.le-sserafim.jp/news/555c78286abe",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -1111,7 +1135,7 @@ var EVENTS = [
   "dateLabel": "2027-01-31 18:00 KST",
   "sort": "2027-01-31",
   "title": "迷你 4 輯《PULSE》發行紀念面對面簽售（Music&Drama，抽選制；同日簽售後另有視訊通話活動）",
-  "venue": "地點僅通知中選者（非公開場地）",
+  "venue": "",
   "url": "https://www.musicndrama.com/winner/?bmode=view&idx=177070972",
   "type": "簽售・粉絲活動",
   "taiwan": false
@@ -1134,7 +1158,8 @@ var EVENTS = [
   "venue": "美國洛杉磯 Crypto.com Arena",
   "url": "https://www.grammy.com/news/2027-grammys-nominations-best-asian-pop-music-performance-nominees/",
   "type": "頒獎・年末舞台",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-02-07"
  },
  {
   "artist": "KiiiKiii",
@@ -1144,7 +1169,8 @@ var EVENTS = [
   "venue": "美國洛杉磯 Crypto.com Arena",
   "url": "https://www.grammy.com/news/2027-grammys-nominations-best-asian-pop-music-performance-nominees/",
   "type": "頒獎・年末舞台",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-02-07"
  },
  {
   "artist": "i-dle",
@@ -1284,7 +1310,8 @@ var EVENTS = [
   "venue": "埼玉所澤／Belluna Dome",
   "url": "https://www.soompi.com/article/1898400wpp/2027-music-core-in-japan-announces-1st-lineup",
   "type": "音樂祭・拼盤",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-03-14"
  },
  {
   "artist": "ILLIT",
@@ -1294,7 +1321,8 @@ var EVENTS = [
   "venue": "埼玉 Belluna Dome",
   "url": "https://biz.chosun.com/en/en-entertainment/2026/12/28/FJ5NDX4UY5CXJLBUJEBPKNUOMM/",
   "type": "音樂祭・拼盤",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-03-14"
  },
  {
   "artist": "TWICE",
@@ -1404,7 +1432,8 @@ var EVENTS = [
   "venue": "新德里 Outdoor Expo Site, Yashobhoomi",
   "url": "https://billboardind.com/weverse-con-festival-india-unveils-lineup-enhypen-le-sserafim-eric-nam-and-more-headed-to-new-delhi/",
   "type": "音樂祭・拼盤",
-  "taiwan": false
+  "taiwan": false,
+  "end": "2027-03-28"
  },
  {
   "artist": "ILLIT",
@@ -1637,14 +1666,14 @@ var EVENTS = [
   "taiwan": false
  },
  {
-  "artist": "IVE",
-  "dateLabel": "日期未公布（2026-12-29 預告片揭露台北站；展期、場地、票價均未公布）",
+  "artist": "i-dle",
+  "dateLabel": "日期未公布（展期 2027-01-10～2027-02-10；抽選報名 2027-01-10～2027-01-25、2027-01-27 公布中選者，本人出席日未公布）",
   "sort": "",
-  "title": "（未確認）YUJIN、WONYOUNG 互動展覽《AN-YOUNG》台北站（藝人本人出席未公布；來源為粉絲彙整站，未查得 STARSHIP／主辦官方頁面交叉證實）",
-  "venue": "台北（確切場地未公布）",
-  "url": "https://ive-fansite.com/news.html?article=rei-s-bubble-update",
-  "type": "快閃店",
-  "taiwan": true
+  "title": "i-dle MEDIA EXHIBITION : CITY of SENSE「EXHIBITION DATE WITH MINNIE」（與 MINNIE 觀展及合照，15 名中選者）",
+  "venue": "曼谷／EMSPHERE",
+  "url": "https://www.instagram.com/p/DhMNgQbkrr4/",
+  "type": "簽售・粉絲活動",
+  "taiwan": false
  },
  {
   "artist": "RESCENE",
@@ -1657,14 +1686,14 @@ var EVENTS = [
   "taiwan": false
  },
  {
-  "artist": "i-dle",
-  "dateLabel": "日期未公布（展期 2027-01-10～2027-02-10；抽選報名 2027-01-10～2027-01-25、2027-01-27 公布中選者，本人出席日未公布）",
+  "artist": "IVE",
+  "dateLabel": "日期未公布（2026-12-29 預告片揭露台北站；展期、場地、票價均未公布）",
   "sort": "",
-  "title": "i-dle MEDIA EXHIBITION : CITY of SENSE「EXHIBITION DATE WITH MINNIE」（與 MINNIE 觀展及合照，15 名中選者）",
-  "venue": "曼谷／EMSPHERE",
-  "url": "https://www.instagram.com/p/DhMNgQbkrr4/",
-  "type": "簽售・粉絲活動",
-  "taiwan": false
+  "title": "（未確認）YUJIN、WONYOUNG 互動展覽《AN-YOUNG》台北站（藝人本人出席未公布；來源為粉絲彙整站，未查得 STARSHIP／主辦官方頁面交叉證實）",
+  "venue": "台北（確切場地未公布）",
+  "url": "https://ive-fansite.com/news.html?article=rei-s-bubble-update",
+  "type": "快閃店",
+  "taiwan": true
  },
  {
   "artist": "ifeye",
@@ -1701,6 +1730,7 @@ function taipeiToday(){
 function eventEndDate(e){
   var label=String(e.dateLabel||"");
   if(!e.sort || label.indexOf("日期未公布")===0) return ""; /* 日期未公布，保留 */
+  if(e.end) return e.end; /* 主網站同步的結束日（多日／快閃店以此為準） */
   /* 只看括號前的日期區間，括號內的報名／預告日期不算活動結束日 */
   var head=label.split(/[（(]/)[0];
   var dates=head.match(/\d{4}-\d{2}-\d{2}/g)||[];
@@ -1796,7 +1826,9 @@ function matches(e){
   if(state.type && e.type!==state.type) return false;
   if(state.tw && !e.taiwan) return false;
   if(state.q){
-    var hay=(e.artist+" "+e.title+" "+e.venue+" "+e.type+" "+e.dateLabel).toLowerCase();
+    var hay=(e.artist+" "+e.title+" "+e.venue+" "+e.type+" "+e.dateLabel+" "
+      +(e.memberRegistrationLabel||"")+" "+(e.memberPresaleLabel||"")+" "
+      +(e.generalSaleLabel||"")+" "+(e.applicationLabel||"")).toLowerCase();
     var terms=state.q.toLowerCase().split(/\s+/).filter(Boolean);
     for(var i=0;i<terms.length;i++){ if(!termMatches(hay,terms[i])) return false; }
   }
@@ -1818,6 +1850,42 @@ function dateBox(e){
   return html;
 }
 
+/* 售票資訊／簽售應募：有公布才顯示，未公布欄位不出現（不猜測）。
+   簽售場地僅公布給中選者時，資料同步時已只留公開城市或留空，
+   卡片不另外寫場地說明。 */
+function ticketInfo(e){
+  var hasTicket=!!(e.ticketUrl||e.memberRegistrationLabel||e.memberPresaleLabel||e.generalSaleLabel);
+  var hasApplication=!!(e.applicationLabel||e.purchaseUrl);
+  if(!hasTicket && !hasApplication) return "";
+  function row(label,value){
+    return value?'<div class="row"><dt>'+label+'</dt><dd>'+esc(value)+'</dd></div>':"";
+  }
+  var h='<div class="ticket-info">';
+  if(hasTicket){
+    h+='<div><h4>售票資訊</h4><dl>'
+      +row("會員登記",e.memberRegistrationLabel)
+      +row("會員預售",e.memberPresaleLabel)
+      +row("一般啟售",e.generalSaleLabel)
+      +'</dl>';
+    if(e.ticketUrl){
+      h+='<a class="ticket-link" href="'+esc(e.ticketUrl)+'" target="_blank" rel="noopener"'
+        +' aria-label="'+esc(e.artist+" "+e.title)+' 的售票頁面">前往售票頁面 ↗</a>';
+    }
+    h+='</div>';
+  }
+  if(hasApplication){
+    h+='<div><h4>簽售應募</h4><dl>'
+      +row("應募期間",e.applicationLabel)
+      +'</dl>';
+    if(e.purchaseUrl){
+      h+='<a class="ticket-link" href="'+esc(e.purchaseUrl)+'" target="_blank" rel="noopener"'
+        +' aria-label="'+esc(e.artist+" "+e.title)+' 的購買／應募頁面">前往購買／應募 ↗</a>';
+    }
+    h+='</div>';
+  }
+  return h+'</div>';
+}
+
 function card(e){
   var color=ARTIST_COLORS[e.artist]||"#6d28d9";
   var h='<article class="card"><div class="datebox">'+dateBox(e)+'</div><div>';
@@ -1825,10 +1893,11 @@ function card(e){
     +'<span class="tag type">'+esc(e.type)+'</span>'
     +(e.taiwan?'<span class="tag tw">台灣場</span>':"")+'</div>';
   h+='<h3>'+esc(e.title)+'</h3>';
-  h+='<p class="venue">'+esc(e.venue)+'</p>';
+  if(e.venue) h+='<p class="venue">'+esc(e.venue)+'</p>';
   if(e.dateLabel!==e.sort){
     h+='<p class="datelabel">'+esc(e.dateLabel)+'</p>';
   }
+  h+=ticketInfo(e);
   if(e.url){
     h+='<div class="card-foot"><a class="source" href="'+esc(e.url)+'" target="_blank" rel="noopener">來源連結 ↗</a></div>';
   }
